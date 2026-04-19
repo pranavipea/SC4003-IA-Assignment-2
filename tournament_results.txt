@@ -1,0 +1,1934 @@
+Tournament batch results
+Runs: 20
+Rounds per match: 100
+Round logs: true
+
+==================== Run 1 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.44 points, NicePlayer scored 4.44 points, and RandomPlayer scored 7.04 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.41 points, NastyPlayer scored 6.41 points, and RandomPlayer scored 4.06 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.32 points, NastyPlayer scored 6.32 points, and T4TPlayer scored 4.12 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 2.67 points, RandomPlayer scored 5.47 points, and RandomPlayer scored 5.42 points.
+NicePlayer scored 4.56 points, RandomPlayer scored 6.96 points, and TolerantPlayer scored 4.56 points.
+NicePlayer scored 4.26 points, RandomPlayer scored 7.16 points, and FreakyPlayer scored 4.26 points.
+NicePlayer scored 3.81 points, RandomPlayer scored 6.16 points, and T4TPlayer scored 5.11 points.
+NicePlayer scored 1.83 points, RandomPlayer scored 4.43 points, and Panduga_Pranavi_Player scored 6.18 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 1.5 points, FreakyPlayer scored 6.5 points, and T4TPlayer scored 4.0 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 4.89 points, T4TPlayer scored 5.49 points, and Panduga_Pranavi_Player scored 6.14 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.32 points, NastyPlayer scored 3.32 points, and RandomPlayer scored 1.12 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and FreakyPlayer scored 2.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 5.03 points, RandomPlayer scored 2.63 points, and RandomPlayer scored 2.38 points.
+NastyPlayer scored 3.38 points, RandomPlayer scored 1.18 points, and TolerantPlayer scored 3.28 points.
+NastyPlayer scored 3.14 points, RandomPlayer scored 1.24 points, and FreakyPlayer scored 3.14 points.
+NastyPlayer scored 4.55 points, RandomPlayer scored 1.75 points, and T4TPlayer scored 3.1 points.
+NastyPlayer scored 3.77 points, RandomPlayer scored 0.97 points, and Panduga_Pranavi_Player scored 3.62 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 2.03 points, TolerantPlayer scored 1.98 points, and FreakyPlayer scored 2.03 points.
+NastyPlayer scored 2.12 points, TolerantPlayer scored 2.02 points, and T4TPlayer scored 2.02 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 5.0 points, FreakyPlayer scored 0.0 points, and FreakyPlayer scored 5.0 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 2.24 points, T4TPlayer scored 2.04 points, and T4TPlayer scored 2.04 points.
+NastyPlayer scored 2.09 points, T4TPlayer scored 2.04 points, and Panduga_Pranavi_Player scored 1.99 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 4.0 points, RandomPlayer scored 4.35 points, and RandomPlayer scored 3.85 points.
+RandomPlayer scored 3.08 points, RandomPlayer scored 3.68 points, and TolerantPlayer scored 4.28 points.
+RandomPlayer scored 5.79 points, RandomPlayer scored 5.24 points, and FreakyPlayer scored 3.09 points.
+RandomPlayer scored 4.49 points, RandomPlayer scored 4.49 points, and T4TPlayer scored 4.14 points.
+RandomPlayer scored 2.66 points, RandomPlayer scored 2.66 points, and Panduga_Pranavi_Player scored 4.96 points.
+RandomPlayer scored 7.02 points, TolerantPlayer scored 4.47 points, and TolerantPlayer scored 4.47 points.
+RandomPlayer scored 1.15 points, TolerantPlayer scored 3.3 points, and FreakyPlayer scored 3.35 points.
+RandomPlayer scored 2.4 points, TolerantPlayer scored 3.85 points, and T4TPlayer scored 3.15 points.
+RandomPlayer scored 2.02 points, TolerantPlayer scored 3.42 points, and Panduga_Pranavi_Player scored 4.12 points.
+RandomPlayer scored 4.04 points, FreakyPlayer scored 1.44 points, and FreakyPlayer scored 6.44 points.
+RandomPlayer scored 6.52 points, FreakyPlayer scored 3.72 points, and T4TPlayer scored 4.72 points.
+RandomPlayer scored 1.01 points, FreakyPlayer scored 3.56 points, and Panduga_Pranavi_Player scored 3.51 points.
+RandomPlayer scored 4.24 points, T4TPlayer scored 4.24 points, and T4TPlayer scored 4.04 points.
+RandomPlayer scored 2.27 points, T4TPlayer scored 3.17 points, and Panduga_Pranavi_Player scored 3.92 points.
+RandomPlayer scored 6.96 points, Panduga_Pranavi_Player scored 4.46 points, and Panduga_Pranavi_Player scored 4.46 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 4.86 points, T4TPlayer scored 5.51 points, and Panduga_Pranavi_Player scored 6.11 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 0.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+FreakyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+FreakyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+FreakyPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 2.09 points, T4TPlayer scored 2.04 points, and Panduga_Pranavi_Player scored 1.99 points.
+FreakyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.85 points, T4TPlayer scored 5.8 points, and Panduga_Pranavi_Player scored 5.95 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 166.67001 points.
+T4TPlayer: 162.52002 points.
+TolerantPlayer: 160.13 points.
+FreakyPlayer: 159.70999 points.
+NastyPlayer: 150.93 points.
+NicePlayer: 149.79 points.
+RandomPlayer: 139.89001 points.
+
+==================== Run 2 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.53 points, NicePlayer scored 4.53 points, and RandomPlayer scored 6.98 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.62 points, NastyPlayer scored 6.62 points, and RandomPlayer scored 3.92 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.62 points, NastyPlayer scored 6.62 points, and T4TPlayer scored 3.92 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 2.97 points, RandomPlayer scored 5.62 points, and RandomPlayer scored 5.37 points.
+NicePlayer scored 4.5 points, RandomPlayer scored 7.0 points, and TolerantPlayer scored 4.5 points.
+NicePlayer scored 4.56 points, RandomPlayer scored 6.96 points, and FreakyPlayer scored 4.56 points.
+NicePlayer scored 3.75 points, RandomPlayer scored 6.2 points, and T4TPlayer scored 5.05 points.
+NicePlayer scored 1.74 points, RandomPlayer scored 4.49 points, and Panduga_Pranavi_Player scored 6.09 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+NicePlayer scored 1.56 points, FreakyPlayer scored 6.56 points, and T4TPlayer scored 3.96 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 4.95 points, T4TPlayer scored 5.45 points, and Panduga_Pranavi_Player scored 6.2 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.23 points, NastyPlayer scored 3.23 points, and RandomPlayer scored 1.18 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and FreakyPlayer scored 2.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 5.09 points, RandomPlayer scored 2.34 points, and RandomPlayer scored 2.69 points.
+NastyPlayer scored 3.47 points, RandomPlayer scored 1.12 points, and TolerantPlayer scored 3.37 points.
+NastyPlayer scored 6.44 points, RandomPlayer scored 4.04 points, and FreakyPlayer scored 1.44 points.
+NastyPlayer scored 3.86 points, RandomPlayer scored 1.71 points, and T4TPlayer scored 2.91 points.
+NastyPlayer scored 3.44 points, RandomPlayer scored 1.09 points, and Panduga_Pranavi_Player scored 3.39 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 2.03 points, TolerantPlayer scored 1.98 points, and FreakyPlayer scored 2.03 points.
+NastyPlayer scored 2.3 points, TolerantPlayer scored 2.05 points, and T4TPlayer scored 2.05 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 2.0 points, FreakyPlayer scored 2.0 points, and FreakyPlayer scored 2.0 points.
+NastyPlayer scored 6.59 points, FreakyPlayer scored 1.59 points, and T4TPlayer scored 3.94 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 2.33 points, T4TPlayer scored 2.08 points, and T4TPlayer scored 2.03 points.
+NastyPlayer scored 2.15 points, T4TPlayer scored 2.05 points, and Panduga_Pranavi_Player scored 2.0 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 4.62 points, RandomPlayer scored 4.07 points, and RandomPlayer scored 3.87 points.
+RandomPlayer scored 3.22 points, RandomPlayer scored 2.92 points, and TolerantPlayer scored 4.42 points.
+RandomPlayer scored 5.12 points, RandomPlayer scored 5.92 points, and FreakyPlayer scored 3.12 points.
+RandomPlayer scored 4.23 points, RandomPlayer scored 4.13 points, and T4TPlayer scored 4.28 points.
+RandomPlayer scored 3.04 points, RandomPlayer scored 2.59 points, and Panduga_Pranavi_Player scored 5.09 points.
+RandomPlayer scored 6.94 points, TolerantPlayer scored 4.59 points, and TolerantPlayer scored 4.59 points.
+RandomPlayer scored 7.02 points, TolerantPlayer scored 4.47 points, and FreakyPlayer scored 4.47 points.
+RandomPlayer scored 6.11 points, TolerantPlayer scored 4.06 points, and T4TPlayer scored 5.11 points.
+RandomPlayer scored 2.12 points, TolerantPlayer scored 3.32 points, and Panduga_Pranavi_Player scored 3.92 points.
+RandomPlayer scored 4.02 points, FreakyPlayer scored 6.47 points, and FreakyPlayer scored 1.47 points.
+RandomPlayer scored 6.17 points, FreakyPlayer scored 3.72 points, and T4TPlayer scored 5.07 points.
+RandomPlayer scored 0.95 points, FreakyPlayer scored 3.65 points, and Panduga_Pranavi_Player scored 3.6 points.
+RandomPlayer scored 4.12 points, T4TPlayer scored 4.32 points, and T4TPlayer scored 4.12 points.
+RandomPlayer scored 2.25 points, T4TPlayer scored 3.25 points, and Panduga_Pranavi_Player scored 4.1 points.
+RandomPlayer scored 7.02 points, Panduga_Pranavi_Player scored 4.37 points, and Panduga_Pranavi_Player scored 4.37 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 5.04 points, T4TPlayer scored 5.39 points, and Panduga_Pranavi_Player scored 6.29 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 5.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+FreakyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+FreakyPlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+FreakyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and T4TPlayer scored 2.02 points.
+FreakyPlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.96 points, T4TPlayer scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 174.45004 points.
+T4TPlayer: 162.85 points.
+TolerantPlayer: 162.03 points.
+FreakyPlayer: 152.71 points.
+RandomPlayer: 151.16 points.
+NastyPlayer: 149.61 points.
+NicePlayer: 138.99 points.
+
+==================== Run 3 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.47 points, NicePlayer scored 4.47 points, and RandomPlayer scored 7.02 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.5 points, NastyPlayer scored 6.5 points, and RandomPlayer scored 4.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.74 points, NastyPlayer scored 6.74 points, and T4TPlayer scored 3.84 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 2.73 points, RandomPlayer scored 5.53 points, and RandomPlayer scored 5.38 points.
+NicePlayer scored 4.44 points, RandomPlayer scored 7.04 points, and TolerantPlayer scored 4.44 points.
+NicePlayer scored 4.29 points, RandomPlayer scored 7.14 points, and FreakyPlayer scored 4.29 points.
+NicePlayer scored 4.02 points, RandomPlayer scored 6.27 points, and T4TPlayer scored 5.07 points.
+NicePlayer scored 2.13 points, RandomPlayer scored 4.28 points, and Panduga_Pranavi_Player scored 6.43 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.47 points, NastyPlayer scored 3.47 points, and RandomPlayer scored 1.02 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and FreakyPlayer scored 2.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 4.73 points, RandomPlayer scored 2.78 points, and RandomPlayer scored 2.13 points.
+NastyPlayer scored 3.74 points, RandomPlayer scored 0.94 points, and TolerantPlayer scored 3.64 points.
+NastyPlayer scored 3.59 points, RandomPlayer scored 0.94 points, and FreakyPlayer scored 3.59 points.
+NastyPlayer scored 4.1 points, RandomPlayer scored 1.6 points, and T4TPlayer scored 3.1 points.
+NastyPlayer scored 3.44 points, RandomPlayer scored 1.14 points, and Panduga_Pranavi_Player scored 3.34 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 3.0 points.
+NastyPlayer scored 2.15 points, TolerantPlayer scored 2.0 points, and T4TPlayer scored 2.05 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 3.0 points.
+NastyPlayer scored 6.59 points, FreakyPlayer scored 1.59 points, and T4TPlayer scored 3.94 points.
+NastyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and T4TPlayer scored 2.02 points.
+NastyPlayer scored 2.27 points, T4TPlayer scored 2.07 points, and Panduga_Pranavi_Player scored 2.02 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 4.27 points, RandomPlayer scored 3.77 points, and RandomPlayer scored 4.12 points.
+RandomPlayer scored 5.11 points, RandomPlayer scored 5.26 points, and TolerantPlayer scored 3.31 points.
+RandomPlayer scored 2.23 points, RandomPlayer scored 2.73 points, and FreakyPlayer scored 4.88 points.
+RandomPlayer scored 4.04 points, RandomPlayer scored 4.24 points, and T4TPlayer scored 4.04 points.
+RandomPlayer scored 2.59 points, RandomPlayer scored 2.74 points, and Panduga_Pranavi_Player scored 4.59 points.
+RandomPlayer scored 6.86 points, TolerantPlayer scored 4.71 points, and TolerantPlayer scored 4.71 points.
+RandomPlayer scored 1.03 points, TolerantPlayer scored 3.48 points, and FreakyPlayer scored 3.53 points.
+RandomPlayer scored 2.25 points, TolerantPlayer scored 4.2 points, and T4TPlayer scored 3.15 points.
+RandomPlayer scored 1.67 points, TolerantPlayer scored 3.47 points, and Panduga_Pranavi_Player scored 3.82 points.
+RandomPlayer scored 6.98 points, FreakyPlayer scored 4.53 points, and FreakyPlayer scored 4.53 points.
+RandomPlayer scored 1.74 points, FreakyPlayer scored 4.34 points, and T4TPlayer scored 3.04 points.
+RandomPlayer scored 1.05 points, FreakyPlayer scored 3.65 points, and Panduga_Pranavi_Player scored 3.5 points.
+RandomPlayer scored 3.73 points, T4TPlayer scored 3.83 points, and T4TPlayer scored 3.88 points.
+RandomPlayer scored 1.85 points, T4TPlayer scored 3.1 points, and Panduga_Pranavi_Player scored 4.05 points.
+RandomPlayer scored 7.06 points, Panduga_Pranavi_Player scored 4.31 points, and Panduga_Pranavi_Player scored 4.31 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 4.8 points, T4TPlayer scored 5.35 points, and Panduga_Pranavi_Player scored 6.25 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+FreakyPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+FreakyPlayer scored 2.09 points, T4TPlayer scored 2.04 points, and T4TPlayer scored 1.99 points.
+FreakyPlayer scored 2.69 points, T4TPlayer scored 2.14 points, and Panduga_Pranavi_Player scored 2.09 points.
+FreakyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.99 points, T4TPlayer scored 5.94 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 175.63002 points.
+FreakyPlayer: 166.19 points.
+NastyPlayer: 165.08998 points.
+T4TPlayer: 160.53 points.
+TolerantPlayer: 152.64001 points.
+NicePlayer: 147.63 points.
+RandomPlayer: 132.53 points.
+
+==================== Run 4 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.38 points, NicePlayer scored 4.38 points, and RandomPlayer scored 7.08 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.38 points, NastyPlayer scored 6.38 points, and RandomPlayer scored 4.08 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+NicePlayer scored 1.47 points, NastyPlayer scored 6.47 points, and T4TPlayer scored 4.02 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 2.91 points, RandomPlayer scored 5.36 points, and RandomPlayer scored 5.61 points.
+NicePlayer scored 4.26 points, RandomPlayer scored 7.16 points, and TolerantPlayer scored 4.26 points.
+NicePlayer scored 1.89 points, RandomPlayer scored 3.74 points, and FreakyPlayer scored 6.89 points.
+NicePlayer scored 3.54 points, RandomPlayer scored 6.14 points, and T4TPlayer scored 5.04 points.
+NicePlayer scored 2.04 points, RandomPlayer scored 4.44 points, and Panduga_Pranavi_Player scored 6.24 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.56 points, NastyPlayer scored 3.56 points, and RandomPlayer scored 0.96 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and FreakyPlayer scored 2.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 5.21 points, RandomPlayer scored 2.51 points, and RandomPlayer scored 2.56 points.
+NastyPlayer scored 3.62 points, RandomPlayer scored 1.07 points, and TolerantPlayer scored 3.47 points.
+NastyPlayer scored 6.23 points, RandomPlayer scored 4.18 points, and FreakyPlayer scored 1.23 points.
+NastyPlayer scored 4.07 points, RandomPlayer scored 1.62 points, and T4TPlayer scored 3.07 points.
+NastyPlayer scored 3.17 points, RandomPlayer scored 1.27 points, and Panduga_Pranavi_Player scored 3.12 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 2.03 points, TolerantPlayer scored 1.98 points, and FreakyPlayer scored 2.03 points.
+NastyPlayer scored 2.09 points, TolerantPlayer scored 1.99 points, and T4TPlayer scored 2.04 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 5.0 points, FreakyPlayer scored 0.0 points, and FreakyPlayer scored 5.0 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 2.09 points, T4TPlayer scored 1.99 points, and T4TPlayer scored 2.04 points.
+NastyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and Panduga_Pranavi_Player scored 2.02 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 3.98 points, RandomPlayer scored 4.13 points, and RandomPlayer scored 3.73 points.
+RandomPlayer scored 2.63 points, RandomPlayer scored 2.38 points, and TolerantPlayer scored 4.83 points.
+RandomPlayer scored 5.21 points, RandomPlayer scored 5.81 points, and FreakyPlayer scored 3.06 points.
+RandomPlayer scored 3.74 points, RandomPlayer scored 3.99 points, and T4TPlayer scored 3.79 points.
+RandomPlayer scored 2.61 points, RandomPlayer scored 2.76 points, and Panduga_Pranavi_Player scored 5.11 points.
+RandomPlayer scored 7.04 points, TolerantPlayer scored 4.44 points, and TolerantPlayer scored 4.44 points.
+RandomPlayer scored 7.0 points, TolerantPlayer scored 4.5 points, and FreakyPlayer scored 4.5 points.
+RandomPlayer scored 6.25 points, TolerantPlayer scored 3.75 points, and T4TPlayer scored 5.0 points.
+RandomPlayer scored 2.06 points, TolerantPlayer scored 3.41 points, and Panduga_Pranavi_Player scored 4.21 points.
+RandomPlayer scored 6.94 points, FreakyPlayer scored 4.59 points, and FreakyPlayer scored 4.59 points.
+RandomPlayer scored 6.23 points, FreakyPlayer scored 3.78 points, and T4TPlayer scored 5.03 points.
+RandomPlayer scored 4.39 points, FreakyPlayer scored 2.34 points, and Panduga_Pranavi_Player scored 6.39 points.
+RandomPlayer scored 3.44 points, T4TPlayer scored 3.99 points, and T4TPlayer scored 3.89 points.
+RandomPlayer scored 2.43 points, T4TPlayer scored 3.18 points, and Panduga_Pranavi_Player scored 4.43 points.
+RandomPlayer scored 6.92 points, Panduga_Pranavi_Player scored 4.52 points, and Panduga_Pranavi_Player scored 4.52 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+TolerantPlayer scored 1.99 points, FreakyPlayer scored 2.09 points, and T4TPlayer scored 2.04 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 5.0 points, FreakyPlayer scored 0.0 points, and FreakyPlayer scored 5.0 points.
+FreakyPlayer scored 6.59 points, FreakyPlayer scored 1.59 points, and T4TPlayer scored 3.94 points.
+FreakyPlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+FreakyPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 2.24 points, T4TPlayer scored 2.04 points, and Panduga_Pranavi_Player scored 2.04 points.
+FreakyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.96 points, T4TPlayer scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 179.48001 points.
+T4TPlayer: 164.94002 points.
+TolerantPlayer: 158.64003 points.
+RandomPlayer: 151.44998 points.
+FreakyPlayer: 151.26999 points.
+NastyPlayer: 150.80998 points.
+NicePlayer: 141.09 points.
+
+==================== Run 5 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.62 points, NicePlayer scored 4.62 points, and RandomPlayer scored 6.92 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.5 points, NastyPlayer scored 6.5 points, and RandomPlayer scored 4.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.35 points, NastyPlayer scored 6.35 points, and T4TPlayer scored 4.1 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 2.97 points, RandomPlayer scored 5.22 points, and RandomPlayer scored 5.77 points.
+NicePlayer scored 4.5 points, RandomPlayer scored 7.0 points, and TolerantPlayer scored 4.5 points.
+NicePlayer scored 4.41 points, RandomPlayer scored 7.06 points, and FreakyPlayer scored 4.41 points.
+NicePlayer scored 3.93 points, RandomPlayer scored 6.23 points, and T4TPlayer scored 5.08 points.
+NicePlayer scored 2.07 points, RandomPlayer scored 4.62 points, and Panduga_Pranavi_Player scored 6.07 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 4.89 points, T4TPlayer scored 5.44 points, and Panduga_Pranavi_Player scored 6.19 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.53 points, NastyPlayer scored 3.53 points, and RandomPlayer scored 0.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 5.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 5.03 points, RandomPlayer scored 2.63 points, and RandomPlayer scored 2.38 points.
+NastyPlayer scored 3.5 points, RandomPlayer scored 1.1 points, and TolerantPlayer scored 3.4 points.
+NastyPlayer scored 3.26 points, RandomPlayer scored 1.16 points, and FreakyPlayer scored 3.26 points.
+NastyPlayer scored 3.86 points, RandomPlayer scored 1.86 points, and T4TPlayer scored 2.76 points.
+NastyPlayer scored 3.71 points, RandomPlayer scored 0.91 points, and Panduga_Pranavi_Player scored 3.66 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 3.0 points.
+NastyPlayer scored 2.09 points, TolerantPlayer scored 1.99 points, and T4TPlayer scored 2.04 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 2.0 points, FreakyPlayer scored 2.0 points, and FreakyPlayer scored 2.0 points.
+NastyPlayer scored 6.38 points, FreakyPlayer scored 1.38 points, and T4TPlayer scored 4.08 points.
+NastyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 2.06 points, T4TPlayer scored 2.01 points, and T4TPlayer scored 2.01 points.
+NastyPlayer scored 2.09 points, T4TPlayer scored 2.04 points, and Panduga_Pranavi_Player scored 1.99 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 4.0 points, RandomPlayer scored 4.05 points, and RandomPlayer scored 4.15 points.
+RandomPlayer scored 5.47 points, RandomPlayer scored 5.27 points, and TolerantPlayer scored 3.22 points.
+RandomPlayer scored 2.69 points, RandomPlayer scored 2.24 points, and FreakyPlayer scored 4.79 points.
+RandomPlayer scored 3.95 points, RandomPlayer scored 4.35 points, and T4TPlayer scored 3.9 points.
+RandomPlayer scored 2.76 points, RandomPlayer scored 2.61 points, and Panduga_Pranavi_Player scored 4.71 points.
+RandomPlayer scored 7.1 points, TolerantPlayer scored 4.35 points, and TolerantPlayer scored 4.35 points.
+RandomPlayer scored 1.01 points, TolerantPlayer scored 3.51 points, and FreakyPlayer scored 3.56 points.
+RandomPlayer scored 6.17 points, TolerantPlayer scored 3.72 points, and T4TPlayer scored 5.07 points.
+RandomPlayer scored 1.86 points, TolerantPlayer scored 3.36 points, and Panduga_Pranavi_Player scored 3.86 points.
+RandomPlayer scored 6.96 points, FreakyPlayer scored 4.56 points, and FreakyPlayer scored 4.56 points.
+RandomPlayer scored 6.2 points, FreakyPlayer scored 3.6 points, and T4TPlayer scored 5.0 points.
+RandomPlayer scored 1.02 points, FreakyPlayer scored 3.62 points, and Panduga_Pranavi_Player scored 3.52 points.
+RandomPlayer scored 3.34 points, T4TPlayer scored 3.69 points, and T4TPlayer scored 3.49 points.
+RandomPlayer scored 2.3 points, T4TPlayer scored 3.25 points, and Panduga_Pranavi_Player scored 4.25 points.
+RandomPlayer scored 6.96 points, Panduga_Pranavi_Player scored 4.46 points, and Panduga_Pranavi_Player scored 4.46 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 4.77 points, T4TPlayer scored 5.52 points, and Panduga_Pranavi_Player scored 6.07 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 5.0 points, FreakyPlayer scored 0.0 points, and FreakyPlayer scored 5.0 points.
+FreakyPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+FreakyPlayer scored 2.06 points, T4TPlayer scored 2.01 points, and T4TPlayer scored 2.01 points.
+FreakyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and Panduga_Pranavi_Player scored 2.02 points.
+FreakyPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.96 points, T4TPlayer scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 176.28004 points.
+NastyPlayer: 164.06998 points.
+T4TPlayer: 163.38002 points.
+TolerantPlayer: 159.81001 points.
+NicePlayer: 152.76001 points.
+FreakyPlayer: 149.15999 points.
+RandomPlayer: 142.3 points.
+
+==================== Run 6 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.29 points, NicePlayer scored 4.29 points, and RandomPlayer scored 7.14 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.74 points, NastyPlayer scored 6.74 points, and RandomPlayer scored 3.84 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.41 points, NastyPlayer scored 6.41 points, and T4TPlayer scored 4.06 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 3.27 points, RandomPlayer scored 5.72 points, and RandomPlayer scored 5.37 points.
+NicePlayer scored 4.62 points, RandomPlayer scored 6.92 points, and TolerantPlayer scored 4.62 points.
+NicePlayer scored 4.41 points, RandomPlayer scored 7.06 points, and FreakyPlayer scored 4.41 points.
+NicePlayer scored 3.93 points, RandomPlayer scored 6.38 points, and T4TPlayer scored 4.93 points.
+NicePlayer scored 2.82 points, RandomPlayer scored 4.77 points, and Panduga_Pranavi_Player scored 6.17 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.35 points, FreakyPlayer scored 6.35 points, and T4TPlayer scored 4.1 points.
+NicePlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.56 points, NastyPlayer scored 3.56 points, and RandomPlayer scored 0.96 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 5.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 4.91 points, RandomPlayer scored 2.46 points, and RandomPlayer scored 2.51 points.
+NastyPlayer scored 3.5 points, RandomPlayer scored 1.25 points, and TolerantPlayer scored 3.25 points.
+NastyPlayer scored 6.62 points, RandomPlayer scored 3.92 points, and FreakyPlayer scored 1.62 points.
+NastyPlayer scored 4.19 points, RandomPlayer scored 1.99 points, and T4TPlayer scored 2.74 points.
+NastyPlayer scored 3.71 points, RandomPlayer scored 0.91 points, and Panduga_Pranavi_Player scored 3.66 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 2.03 points, TolerantPlayer scored 1.98 points, and FreakyPlayer scored 2.03 points.
+NastyPlayer scored 2.12 points, TolerantPlayer scored 2.02 points, and T4TPlayer scored 2.02 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 5.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and T4TPlayer scored 2.02 points.
+NastyPlayer scored 2.36 points, T4TPlayer scored 2.06 points, and Panduga_Pranavi_Player scored 2.06 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 3.88 points, RandomPlayer scored 3.98 points, and RandomPlayer scored 4.18 points.
+RandomPlayer scored 2.91 points, RandomPlayer scored 3.06 points, and TolerantPlayer scored 4.51 points.
+RandomPlayer scored 2.52 points, RandomPlayer scored 2.52 points, and FreakyPlayer scored 5.12 points.
+RandomPlayer scored 3.85 points, RandomPlayer scored 4.15 points, and T4TPlayer scored 4.2 points.
+RandomPlayer scored 2.57 points, RandomPlayer scored 3.02 points, and Panduga_Pranavi_Player scored 5.17 points.
+RandomPlayer scored 7.18 points, TolerantPlayer scored 4.23 points, and TolerantPlayer scored 4.23 points.
+RandomPlayer scored 1.13 points, TolerantPlayer scored 3.33 points, and FreakyPlayer scored 3.38 points.
+RandomPlayer scored 6.24 points, TolerantPlayer scored 3.84 points, and T4TPlayer scored 5.04 points.
+RandomPlayer scored 2.15 points, TolerantPlayer scored 3.3 points, and Panduga_Pranavi_Player scored 3.95 points.
+RandomPlayer scored 0.96 points, FreakyPlayer scored 3.56 points, and FreakyPlayer scored 3.56 points.
+RandomPlayer scored 1.79 points, FreakyPlayer scored 4.19 points, and T4TPlayer scored 2.94 points.
+RandomPlayer scored 1.1 points, FreakyPlayer scored 3.65 points, and Panduga_Pranavi_Player scored 3.45 points.
+RandomPlayer scored 4.39 points, T4TPlayer scored 4.14 points, and T4TPlayer scored 3.99 points.
+RandomPlayer scored 2.08 points, T4TPlayer scored 3.08 points, and Panduga_Pranavi_Player scored 3.88 points.
+RandomPlayer scored 7.14 points, Panduga_Pranavi_Player scored 4.19 points, and Panduga_Pranavi_Player scored 4.19 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 1.99 points, FreakyPlayer scored 2.09 points, and T4TPlayer scored 2.04 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+FreakyPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+FreakyPlayer scored 2.09 points, T4TPlayer scored 1.99 points, and T4TPlayer scored 2.04 points.
+FreakyPlayer scored 2.3 points, T4TPlayer scored 2.05 points, and Panduga_Pranavi_Player scored 2.05 points.
+FreakyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.99 points, T4TPlayer scored 5.94 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 175.68002 points.
+NastyPlayer: 161.04 points.
+T4TPlayer: 155.29002 points.
+FreakyPlayer: 153.09999 points.
+TolerantPlayer: 150.88002 points.
+NicePlayer: 146.97 points.
+RandomPlayer: 131.99998 points.
+
+==================== Run 7 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.47 points, NicePlayer scored 4.47 points, and RandomPlayer scored 7.02 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.35 points, NastyPlayer scored 6.35 points, and RandomPlayer scored 4.1 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.86 points, NastyPlayer scored 6.86 points, and T4TPlayer scored 3.76 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 3.06 points, RandomPlayer scored 5.51 points, and RandomPlayer scored 5.51 points.
+NicePlayer scored 4.32 points, RandomPlayer scored 7.12 points, and TolerantPlayer scored 4.32 points.
+NicePlayer scored 1.56 points, RandomPlayer scored 3.96 points, and FreakyPlayer scored 6.56 points.
+NicePlayer scored 3.54 points, RandomPlayer scored 6.09 points, and T4TPlayer scored 5.09 points.
+NicePlayer scored 1.74 points, RandomPlayer scored 4.49 points, and Panduga_Pranavi_Player scored 6.09 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 4.89 points, T4TPlayer scored 5.49 points, and Panduga_Pranavi_Player scored 6.14 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.5 points, NastyPlayer scored 3.5 points, and RandomPlayer scored 1.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 5.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 5.0 points, RandomPlayer scored 2.3 points, and RandomPlayer scored 2.7 points.
+NastyPlayer scored 3.41 points, RandomPlayer scored 1.11 points, and TolerantPlayer scored 3.36 points.
+NastyPlayer scored 3.47 points, RandomPlayer scored 1.02 points, and FreakyPlayer scored 3.47 points.
+NastyPlayer scored 4.31 points, RandomPlayer scored 1.71 points, and T4TPlayer scored 3.06 points.
+NastyPlayer scored 3.41 points, RandomPlayer scored 1.11 points, and Panduga_Pranavi_Player scored 3.36 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 2.03 points, TolerantPlayer scored 1.98 points, and FreakyPlayer scored 2.03 points.
+NastyPlayer scored 2.21 points, TolerantPlayer scored 2.01 points, and T4TPlayer scored 2.06 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 5.0 points, FreakyPlayer scored 0.0 points, and FreakyPlayer scored 5.0 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and T4TPlayer scored 2.02 points.
+NastyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and Panduga_Pranavi_Player scored 2.02 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 4.3 points, RandomPlayer scored 4.25 points, and RandomPlayer scored 4.05 points.
+RandomPlayer scored 2.34 points, RandomPlayer scored 2.84 points, and TolerantPlayer scored 4.94 points.
+RandomPlayer scored 2.61 points, RandomPlayer scored 2.31 points, and FreakyPlayer scored 4.76 points.
+RandomPlayer scored 3.93 points, RandomPlayer scored 4.13 points, and T4TPlayer scored 3.98 points.
+RandomPlayer scored 2.88 points, RandomPlayer scored 2.93 points, and Panduga_Pranavi_Player scored 5.03 points.
+RandomPlayer scored 7.0 points, TolerantPlayer scored 4.5 points, and TolerantPlayer scored 4.5 points.
+RandomPlayer scored 6.94 points, TolerantPlayer scored 4.59 points, and FreakyPlayer scored 4.59 points.
+RandomPlayer scored 6.17 points, TolerantPlayer scored 3.62 points, and T4TPlayer scored 4.97 points.
+RandomPlayer scored 1.78 points, TolerantPlayer scored 3.48 points, and Panduga_Pranavi_Player scored 3.78 points.
+RandomPlayer scored 1.04 points, FreakyPlayer scored 3.44 points, and FreakyPlayer scored 3.44 points.
+RandomPlayer scored 6.35 points, FreakyPlayer scored 3.75 points, and T4TPlayer scored 4.9 points.
+RandomPlayer scored 4.42 points, FreakyPlayer scored 2.07 points, and Panduga_Pranavi_Player scored 6.27 points.
+RandomPlayer scored 4.47 points, T4TPlayer scored 4.17 points, and T4TPlayer scored 4.32 points.
+RandomPlayer scored 2.06 points, T4TPlayer scored 3.16 points, and Panduga_Pranavi_Player scored 4.26 points.
+RandomPlayer scored 7.12 points, Panduga_Pranavi_Player scored 4.22 points, and Panduga_Pranavi_Player scored 4.22 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+TolerantPlayer scored 2.02 points, FreakyPlayer scored 2.12 points, and T4TPlayer scored 2.02 points.
+TolerantPlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 0.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+FreakyPlayer scored 6.5 points, FreakyPlayer scored 1.5 points, and T4TPlayer scored 4.0 points.
+FreakyPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+FreakyPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 2.09 points, T4TPlayer scored 2.04 points, and Panduga_Pranavi_Player scored 1.99 points.
+FreakyPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.95 points, T4TPlayer scored 5.95 points, and Panduga_Pranavi_Player scored 5.9 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 178.33002 points.
+T4TPlayer: 164.89 points.
+TolerantPlayer: 159.14003 points.
+NicePlayer: 151.92 points.
+NastyPlayer: 151.52998 points.
+FreakyPlayer: 148.56 points.
+RandomPlayer: 138.66998 points.
+
+==================== Run 8 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.32 points, NicePlayer scored 4.32 points, and RandomPlayer scored 7.12 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.41 points, NastyPlayer scored 6.41 points, and RandomPlayer scored 4.06 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.62 points, NastyPlayer scored 6.62 points, and T4TPlayer scored 3.92 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 3.03 points, RandomPlayer scored 5.58 points, and RandomPlayer scored 5.43 points.
+NicePlayer scored 4.71 points, RandomPlayer scored 6.86 points, and TolerantPlayer scored 4.71 points.
+NicePlayer scored 1.59 points, RandomPlayer scored 3.94 points, and FreakyPlayer scored 6.59 points.
+NicePlayer scored 3.93 points, RandomPlayer scored 6.13 points, and T4TPlayer scored 5.18 points.
+NicePlayer scored 2.16 points, RandomPlayer scored 4.61 points, and Panduga_Pranavi_Player scored 6.11 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.59 points, FreakyPlayer scored 6.59 points, and T4TPlayer scored 3.94 points.
+NicePlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.35 points, NastyPlayer scored 3.35 points, and RandomPlayer scored 1.1 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 5.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 5.0 points, RandomPlayer scored 2.2 points, and RandomPlayer scored 2.8 points.
+NastyPlayer scored 3.62 points, RandomPlayer scored 0.97 points, and TolerantPlayer scored 3.57 points.
+NastyPlayer scored 6.53 points, RandomPlayer scored 3.98 points, and FreakyPlayer scored 1.53 points.
+NastyPlayer scored 4.37 points, RandomPlayer scored 1.67 points, and T4TPlayer scored 3.12 points.
+NastyPlayer scored 3.56 points, RandomPlayer scored 1.01 points, and Panduga_Pranavi_Player scored 3.51 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 3.0 points.
+NastyPlayer scored 2.09 points, TolerantPlayer scored 1.99 points, and T4TPlayer scored 2.04 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 2.0 points, FreakyPlayer scored 2.0 points, and FreakyPlayer scored 2.0 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 2.15 points, T4TPlayer scored 2.05 points, and T4TPlayer scored 2.0 points.
+NastyPlayer scored 2.09 points, T4TPlayer scored 2.04 points, and Panduga_Pranavi_Player scored 1.99 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 4.08 points, RandomPlayer scored 4.43 points, and RandomPlayer scored 4.13 points.
+RandomPlayer scored 4.22 points, RandomPlayer scored 4.62 points, and TolerantPlayer scored 3.72 points.
+RandomPlayer scored 2.4 points, RandomPlayer scored 2.6 points, and FreakyPlayer scored 5.0 points.
+RandomPlayer scored 3.97 points, RandomPlayer scored 3.52 points, and T4TPlayer scored 3.67 points.
+RandomPlayer scored 2.54 points, RandomPlayer scored 2.84 points, and Panduga_Pranavi_Player scored 4.94 points.
+RandomPlayer scored 6.96 points, TolerantPlayer scored 4.56 points, and TolerantPlayer scored 4.56 points.
+RandomPlayer scored 1.15 points, TolerantPlayer scored 3.3 points, and FreakyPlayer scored 3.35 points.
+RandomPlayer scored 3.11 points, TolerantPlayer scored 3.86 points, and T4TPlayer scored 3.51 points.
+RandomPlayer scored 1.82 points, TolerantPlayer scored 3.37 points, and Panduga_Pranavi_Player scored 3.77 points.
+RandomPlayer scored 6.82 points, FreakyPlayer scored 4.77 points, and FreakyPlayer scored 4.77 points.
+RandomPlayer scored 1.83 points, FreakyPlayer scored 4.73 points, and T4TPlayer scored 3.08 points.
+RandomPlayer scored 1.01 points, FreakyPlayer scored 3.56 points, and Panduga_Pranavi_Player scored 3.51 points.
+RandomPlayer scored 3.08 points, T4TPlayer scored 3.53 points, and T4TPlayer scored 3.83 points.
+RandomPlayer scored 2.19 points, T4TPlayer scored 3.14 points, and Panduga_Pranavi_Player scored 4.19 points.
+RandomPlayer scored 6.92 points, Panduga_Pranavi_Player scored 4.52 points, and Panduga_Pranavi_Player scored 4.52 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 1.98 points, FreakyPlayer scored 2.03 points, and FreakyPlayer scored 2.03 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+FreakyPlayer scored 6.5 points, FreakyPlayer scored 1.5 points, and T4TPlayer scored 4.0 points.
+FreakyPlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+FreakyPlayer scored 2.09 points, T4TPlayer scored 2.04 points, and T4TPlayer scored 1.99 points.
+FreakyPlayer scored 2.54 points, T4TPlayer scored 2.09 points, and Panduga_Pranavi_Player scored 2.09 points.
+FreakyPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.98 points, T4TPlayer scored 5.93 points, and Panduga_Pranavi_Player scored 5.93 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 180.96002 points.
+TolerantPlayer: 158.20001 points.
+NastyPlayer: 157.37997 points.
+T4TPlayer: 154.97998 points.
+NicePlayer: 146.52 points.
+FreakyPlayer: 146.3 points.
+RandomPlayer: 131.70001 points.
+
+==================== Run 9 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.74 points, NicePlayer scored 4.74 points, and RandomPlayer scored 6.84 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.29 points, NastyPlayer scored 6.29 points, and RandomPlayer scored 4.14 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.89 points, NastyPlayer scored 6.89 points, and T4TPlayer scored 3.74 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 3.3 points, RandomPlayer scored 5.5 points, and RandomPlayer scored 5.6 points.
+NicePlayer scored 4.5 points, RandomPlayer scored 7.0 points, and TolerantPlayer scored 4.5 points.
+NicePlayer scored 1.35 points, RandomPlayer scored 4.1 points, and FreakyPlayer scored 6.35 points.
+NicePlayer scored 3.9 points, RandomPlayer scored 6.4 points, and T4TPlayer scored 4.9 points.
+NicePlayer scored 1.92 points, RandomPlayer scored 4.22 points, and Panduga_Pranavi_Player scored 6.42 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.47 points, FreakyPlayer scored 6.47 points, and T4TPlayer scored 4.02 points.
+NicePlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.44 points, NastyPlayer scored 3.44 points, and RandomPlayer scored 1.04 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 5.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 5.06 points, RandomPlayer scored 2.61 points, and RandomPlayer scored 2.41 points.
+NastyPlayer scored 3.59 points, RandomPlayer scored 1.04 points, and TolerantPlayer scored 3.49 points.
+NastyPlayer scored 3.56 points, RandomPlayer scored 0.96 points, and FreakyPlayer scored 3.56 points.
+NastyPlayer scored 4.19 points, RandomPlayer scored 1.79 points, and T4TPlayer scored 2.94 points.
+NastyPlayer scored 3.98 points, RandomPlayer scored 0.83 points, and Panduga_Pranavi_Player scored 3.83 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 2.03 points, TolerantPlayer scored 1.98 points, and FreakyPlayer scored 2.03 points.
+NastyPlayer scored 2.18 points, TolerantPlayer scored 2.03 points, and T4TPlayer scored 2.03 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 5.0 points, FreakyPlayer scored 0.0 points, and FreakyPlayer scored 5.0 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and T4TPlayer scored 2.02 points.
+NastyPlayer scored 2.24 points, T4TPlayer scored 2.04 points, and Panduga_Pranavi_Player scored 2.04 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 3.97 points, RandomPlayer scored 4.52 points, and RandomPlayer scored 3.67 points.
+RandomPlayer scored 4.14 points, RandomPlayer scored 4.24 points, and TolerantPlayer scored 3.94 points.
+RandomPlayer scored 5.38 points, RandomPlayer scored 5.53 points, and FreakyPlayer scored 2.73 points.
+RandomPlayer scored 3.85 points, RandomPlayer scored 3.95 points, and T4TPlayer scored 4.2 points.
+RandomPlayer scored 2.49 points, RandomPlayer scored 2.74 points, and Panduga_Pranavi_Player scored 4.89 points.
+RandomPlayer scored 6.98 points, TolerantPlayer scored 4.53 points, and TolerantPlayer scored 4.53 points.
+RandomPlayer scored 7.0 points, TolerantPlayer scored 4.5 points, and FreakyPlayer scored 4.5 points.
+RandomPlayer scored 3.32 points, TolerantPlayer scored 3.82 points, and T4TPlayer scored 3.62 points.
+RandomPlayer scored 2.35 points, TolerantPlayer scored 3.2 points, and Panduga_Pranavi_Player scored 4.25 points.
+RandomPlayer scored 3.88 points, FreakyPlayer scored 1.68 points, and FreakyPlayer scored 6.68 points.
+RandomPlayer scored 6.09 points, FreakyPlayer scored 3.69 points, and T4TPlayer scored 5.14 points.
+RandomPlayer scored 1.11 points, FreakyPlayer scored 3.41 points, and Panduga_Pranavi_Player scored 3.36 points.
+RandomPlayer scored 3.89 points, T4TPlayer scored 3.94 points, and T4TPlayer scored 3.89 points.
+RandomPlayer scored 2.33 points, T4TPlayer scored 3.28 points, and Panduga_Pranavi_Player scored 4.43 points.
+RandomPlayer scored 7.0 points, Panduga_Pranavi_Player scored 4.4 points, and Panduga_Pranavi_Player scored 4.4 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 4.89 points, T4TPlayer scored 5.44 points, and Panduga_Pranavi_Player scored 6.19 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 3.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+FreakyPlayer scored 6.65 points, FreakyPlayer scored 1.65 points, and T4TPlayer scored 3.9 points.
+FreakyPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+FreakyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and T4TPlayer scored 2.02 points.
+FreakyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and Panduga_Pranavi_Player scored 2.02 points.
+FreakyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 171.29004 points.
+TolerantPlayer: 158.05 points.
+FreakyPlayer: 157.93999 points.
+T4TPlayer: 157.02002 points.
+NastyPlayer: 152.24998 points.
+NicePlayer: 146.94 points.
+RandomPlayer: 142.90999 points.
+
+==================== Run 10 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.68 points, NicePlayer scored 4.68 points, and RandomPlayer scored 6.88 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.68 points, NastyPlayer scored 6.68 points, and RandomPlayer scored 3.88 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.5 points, NastyPlayer scored 6.5 points, and T4TPlayer scored 4.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 3.18 points, RandomPlayer scored 5.63 points, and RandomPlayer scored 5.43 points.
+NicePlayer scored 4.38 points, RandomPlayer scored 7.08 points, and TolerantPlayer scored 4.38 points.
+NicePlayer scored 4.38 points, RandomPlayer scored 7.08 points, and FreakyPlayer scored 4.38 points.
+NicePlayer scored 3.84 points, RandomPlayer scored 6.34 points, and T4TPlayer scored 4.94 points.
+NicePlayer scored 1.77 points, RandomPlayer scored 4.37 points, and Panduga_Pranavi_Player scored 6.22 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.23 points, NastyPlayer scored 3.23 points, and RandomPlayer scored 1.18 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and FreakyPlayer scored 2.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 4.73 points, RandomPlayer scored 2.33 points, and RandomPlayer scored 2.58 points.
+NastyPlayer scored 3.68 points, RandomPlayer scored 0.98 points, and TolerantPlayer scored 3.58 points.
+NastyPlayer scored 6.53 points, RandomPlayer scored 3.98 points, and FreakyPlayer scored 1.53 points.
+NastyPlayer scored 4.07 points, RandomPlayer scored 1.77 points, and T4TPlayer scored 2.92 points.
+NastyPlayer scored 3.65 points, RandomPlayer scored 1.0 points, and Panduga_Pranavi_Player scored 3.55 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 3.0 points.
+NastyPlayer scored 2.12 points, TolerantPlayer scored 2.02 points, and T4TPlayer scored 2.02 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 5.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 2.15 points, T4TPlayer scored 2.0 points, and T4TPlayer scored 2.05 points.
+NastyPlayer scored 2.24 points, T4TPlayer scored 2.04 points, and Panduga_Pranavi_Player scored 2.04 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 3.9 points, RandomPlayer scored 4.25 points, and RandomPlayer scored 4.05 points.
+RandomPlayer scored 3.43 points, RandomPlayer scored 3.03 points, and TolerantPlayer scored 4.58 points.
+RandomPlayer scored 5.44 points, RandomPlayer scored 5.54 points, and FreakyPlayer scored 2.94 points.
+RandomPlayer scored 4.04 points, RandomPlayer scored 4.09 points, and T4TPlayer scored 3.79 points.
+RandomPlayer scored 2.36 points, RandomPlayer scored 2.81 points, and Panduga_Pranavi_Player scored 4.51 points.
+RandomPlayer scored 6.96 points, TolerantPlayer scored 4.56 points, and TolerantPlayer scored 4.56 points.
+RandomPlayer scored 6.96 points, TolerantPlayer scored 4.56 points, and FreakyPlayer scored 4.56 points.
+RandomPlayer scored 6.49 points, TolerantPlayer scored 3.99 points, and T4TPlayer scored 4.84 points.
+RandomPlayer scored 2.71 points, TolerantPlayer scored 3.31 points, and Panduga_Pranavi_Player scored 4.66 points.
+RandomPlayer scored 4.02 points, FreakyPlayer scored 1.47 points, and FreakyPlayer scored 6.47 points.
+RandomPlayer scored 1.74 points, FreakyPlayer scored 4.34 points, and T4TPlayer scored 3.04 points.
+RandomPlayer scored 4.97 points, FreakyPlayer scored 1.77 points, and Panduga_Pranavi_Player scored 5.62 points.
+RandomPlayer scored 4.4 points, T4TPlayer scored 4.1 points, and T4TPlayer scored 4.3 points.
+RandomPlayer scored 3.43 points, T4TPlayer scored 4.03 points, and Panduga_Pranavi_Player scored 4.78 points.
+RandomPlayer scored 6.9 points, Panduga_Pranavi_Player scored 4.55 points, and Panduga_Pranavi_Player scored 4.55 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 2.03 points, FreakyPlayer scored 2.18 points, and T4TPlayer scored 2.03 points.
+TolerantPlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 4.86 points, T4TPlayer scored 5.51 points, and Panduga_Pranavi_Player scored 6.11 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+FreakyPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+FreakyPlayer scored 2.15 points, T4TPlayer scored 2.05 points, and T4TPlayer scored 2.0 points.
+FreakyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and Panduga_Pranavi_Player scored 2.02 points.
+FreakyPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.93 points, T4TPlayer scored 5.98 points, and Panduga_Pranavi_Player scored 5.93 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 185.45004 points.
+NastyPlayer: 160.02 points.
+TolerantPlayer: 159.31 points.
+T4TPlayer: 157.5 points.
+FreakyPlayer: 154.6 points.
+NicePlayer: 153.68999 points.
+RandomPlayer: 152.02998 points.
+
+==================== Run 11 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.59 points, NicePlayer scored 4.59 points, and RandomPlayer scored 6.94 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.5 points, NastyPlayer scored 6.5 points, and RandomPlayer scored 4.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+NicePlayer scored 1.56 points, NastyPlayer scored 6.56 points, and T4TPlayer scored 3.96 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 3.18 points, RandomPlayer scored 5.33 points, and RandomPlayer scored 5.73 points.
+NicePlayer scored 4.26 points, RandomPlayer scored 7.16 points, and TolerantPlayer scored 4.26 points.
+NicePlayer scored 1.59 points, RandomPlayer scored 3.94 points, and FreakyPlayer scored 6.59 points.
+NicePlayer scored 3.6 points, RandomPlayer scored 6.2 points, and T4TPlayer scored 5.0 points.
+NicePlayer scored 1.74 points, RandomPlayer scored 4.34 points, and Panduga_Pranavi_Player scored 6.24 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 4.89 points, T4TPlayer scored 5.29 points, and Panduga_Pranavi_Player scored 6.34 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.53 points, NastyPlayer scored 3.53 points, and RandomPlayer scored 0.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 5.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 5.03 points, RandomPlayer scored 2.63 points, and RandomPlayer scored 2.38 points.
+NastyPlayer scored 3.62 points, RandomPlayer scored 0.97 points, and TolerantPlayer scored 3.57 points.
+NastyPlayer scored 6.74 points, RandomPlayer scored 3.84 points, and FreakyPlayer scored 1.74 points.
+NastyPlayer scored 4.49 points, RandomPlayer scored 1.99 points, and T4TPlayer scored 2.84 points.
+NastyPlayer scored 3.38 points, RandomPlayer scored 1.13 points, and Panduga_Pranavi_Player scored 3.33 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 3.0 points.
+NastyPlayer scored 2.93 points, TolerantPlayer scored 2.13 points, and T4TPlayer scored 2.18 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 3.0 points.
+NastyPlayer scored 6.62 points, FreakyPlayer scored 1.62 points, and T4TPlayer scored 3.92 points.
+NastyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 2.09 points, T4TPlayer scored 1.99 points, and T4TPlayer scored 2.04 points.
+NastyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and Panduga_Pranavi_Player scored 2.02 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 4.04 points, RandomPlayer scored 3.89 points, and RandomPlayer scored 3.99 points.
+RandomPlayer scored 4.81 points, RandomPlayer scored 5.16 points, and TolerantPlayer scored 3.31 points.
+RandomPlayer scored 2.45 points, RandomPlayer scored 2.65 points, and FreakyPlayer scored 5.3 points.
+RandomPlayer scored 4.08 points, RandomPlayer scored 4.18 points, and T4TPlayer scored 3.98 points.
+RandomPlayer scored 2.73 points, RandomPlayer scored 2.88 points, and Panduga_Pranavi_Player scored 5.03 points.
+RandomPlayer scored 7.02 points, TolerantPlayer scored 4.47 points, and TolerantPlayer scored 4.47 points.
+RandomPlayer scored 7.06 points, TolerantPlayer scored 4.41 points, and FreakyPlayer scored 4.41 points.
+RandomPlayer scored 6.15 points, TolerantPlayer scored 3.45 points, and T4TPlayer scored 5.0 points.
+RandomPlayer scored 2.19 points, TolerantPlayer scored 3.39 points, and Panduga_Pranavi_Player scored 4.34 points.
+RandomPlayer scored 0.84 points, FreakyPlayer scored 3.74 points, and FreakyPlayer scored 3.74 points.
+RandomPlayer scored 1.95 points, FreakyPlayer scored 5.0 points, and T4TPlayer scored 3.05 points.
+RandomPlayer scored 5.01 points, FreakyPlayer scored 2.76 points, and Panduga_Pranavi_Player scored 5.91 points.
+RandomPlayer scored 4.53 points, T4TPlayer scored 4.08 points, and T4TPlayer scored 4.23 points.
+RandomPlayer scored 1.94 points, T4TPlayer scored 2.94 points, and Panduga_Pranavi_Player scored 4.04 points.
+RandomPlayer scored 6.9 points, Panduga_Pranavi_Player scored 4.55 points, and Panduga_Pranavi_Player scored 4.55 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 3.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+FreakyPlayer scored 6.41 points, FreakyPlayer scored 1.41 points, and T4TPlayer scored 4.06 points.
+FreakyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+FreakyPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 4.92 points, T4TPlayer scored 5.47 points, and Panduga_Pranavi_Player scored 6.17 points.
+FreakyPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.96 points, T4TPlayer scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 183.53006 points.
+NastyPlayer: 172.31998 points.
+T4TPlayer: 171.90004 points.
+FreakyPlayer: 158.88 points.
+TolerantPlayer: 156.04001 points.
+NicePlayer: 146.4 points.
+RandomPlayer: 142.00998 points.
+
+==================== Run 12 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.56 points, NicePlayer scored 4.56 points, and RandomPlayer scored 6.96 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.65 points, NastyPlayer scored 6.65 points, and RandomPlayer scored 3.9 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.35 points, NastyPlayer scored 6.35 points, and T4TPlayer scored 4.1 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 2.79 points, RandomPlayer scored 5.24 points, and RandomPlayer scored 5.69 points.
+NicePlayer scored 4.59 points, RandomPlayer scored 6.94 points, and TolerantPlayer scored 4.59 points.
+NicePlayer scored 4.8 points, RandomPlayer scored 6.8 points, and FreakyPlayer scored 4.8 points.
+NicePlayer scored 4.05 points, RandomPlayer scored 6.55 points, and T4TPlayer scored 4.8 points.
+NicePlayer scored 1.89 points, RandomPlayer scored 4.44 points, and Panduga_Pranavi_Player scored 6.19 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 4.83 points, T4TPlayer scored 5.53 points, and Panduga_Pranavi_Player scored 6.08 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.74 points, NastyPlayer scored 3.74 points, and RandomPlayer scored 0.84 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 5.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 4.85 points, RandomPlayer scored 2.6 points, and RandomPlayer scored 2.35 points.
+NastyPlayer scored 3.38 points, RandomPlayer scored 1.28 points, and TolerantPlayer scored 3.18 points.
+NastyPlayer scored 3.65 points, RandomPlayer scored 0.9 points, and FreakyPlayer scored 3.65 points.
+NastyPlayer scored 4.61 points, RandomPlayer scored 1.91 points, and T4TPlayer scored 2.96 points.
+NastyPlayer scored 3.86 points, RandomPlayer scored 0.96 points, and Panduga_Pranavi_Player scored 3.66 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 3.0 points.
+NastyPlayer scored 2.18 points, TolerantPlayer scored 2.03 points, and T4TPlayer scored 2.03 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 3.0 points.
+NastyPlayer scored 6.2 points, FreakyPlayer scored 1.2 points, and T4TPlayer scored 4.2 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 2.06 points, T4TPlayer scored 2.01 points, and T4TPlayer scored 2.01 points.
+NastyPlayer scored 2.09 points, T4TPlayer scored 2.04 points, and Panduga_Pranavi_Player scored 1.99 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 4.03 points, RandomPlayer scored 3.68 points, and RandomPlayer scored 3.93 points.
+RandomPlayer scored 3.23 points, RandomPlayer scored 3.13 points, and TolerantPlayer scored 4.28 points.
+RandomPlayer scored 2.72 points, RandomPlayer scored 2.32 points, and FreakyPlayer scored 5.12 points.
+RandomPlayer scored 4.0 points, RandomPlayer scored 3.85 points, and T4TPlayer scored 3.95 points.
+RandomPlayer scored 2.53 points, RandomPlayer scored 2.63 points, and Panduga_Pranavi_Player scored 4.68 points.
+RandomPlayer scored 6.96 points, TolerantPlayer scored 4.56 points, and TolerantPlayer scored 4.56 points.
+RandomPlayer scored 0.99 points, TolerantPlayer scored 3.54 points, and FreakyPlayer scored 3.59 points.
+RandomPlayer scored 6.29 points, TolerantPlayer scored 4.14 points, and T4TPlayer scored 5.09 points.
+RandomPlayer scored 2.0 points, TolerantPlayer scored 3.15 points, and Panduga_Pranavi_Player scored 3.65 points.
+RandomPlayer scored 7.22 points, FreakyPlayer scored 4.17 points, and FreakyPlayer scored 4.17 points.
+RandomPlayer scored 1.8 points, FreakyPlayer scored 4.25 points, and T4TPlayer scored 2.95 points.
+RandomPlayer scored 1.02 points, FreakyPlayer scored 3.62 points, and Panduga_Pranavi_Player scored 3.52 points.
+RandomPlayer scored 4.53 points, T4TPlayer scored 4.33 points, and T4TPlayer scored 4.38 points.
+RandomPlayer scored 1.62 points, T4TPlayer scored 3.12 points, and Panduga_Pranavi_Player scored 3.82 points.
+RandomPlayer scored 6.9 points, Panduga_Pranavi_Player scored 4.55 points, and Panduga_Pranavi_Player scored 4.55 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 1.98 points, FreakyPlayer scored 2.03 points, and FreakyPlayer scored 2.03 points.
+TolerantPlayer scored 2.02 points, FreakyPlayer scored 2.27 points, and T4TPlayer scored 2.07 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 4.83 points, T4TPlayer scored 5.53 points, and Panduga_Pranavi_Player scored 6.08 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 0.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+FreakyPlayer scored 1.83 points, FreakyPlayer scored 6.83 points, and T4TPlayer scored 3.78 points.
+FreakyPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+FreakyPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.93 points, T4TPlayer scored 5.98 points, and Panduga_Pranavi_Player scored 5.93 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 174.91003 points.
+T4TPlayer: 168.71999 points.
+NastyPlayer: 165.56998 points.
+FreakyPlayer: 157.47 points.
+TolerantPlayer: 153.5 points.
+NicePlayer: 146.73 points.
+RandomPlayer: 132.73999 points.
+
+==================== Run 13 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.44 points, NicePlayer scored 4.44 points, and RandomPlayer scored 7.04 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.11 points, NastyPlayer scored 6.11 points, and RandomPlayer scored 4.26 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+NicePlayer scored 1.26 points, NastyPlayer scored 6.26 points, and T4TPlayer scored 4.16 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 3.12 points, RandomPlayer scored 5.72 points, and RandomPlayer scored 5.32 points.
+NicePlayer scored 4.35 points, RandomPlayer scored 7.1 points, and TolerantPlayer scored 4.35 points.
+NicePlayer scored 4.71 points, RandomPlayer scored 6.86 points, and FreakyPlayer scored 4.71 points.
+NicePlayer scored 4.14 points, RandomPlayer scored 6.34 points, and T4TPlayer scored 5.04 points.
+NicePlayer scored 2.16 points, RandomPlayer scored 4.46 points, and Panduga_Pranavi_Player scored 6.26 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 4.74 points, T4TPlayer scored 5.54 points, and Panduga_Pranavi_Player scored 6.04 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.68 points, NastyPlayer scored 3.68 points, and RandomPlayer scored 0.88 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 5.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 4.94 points, RandomPlayer scored 2.34 points, and RandomPlayer scored 2.64 points.
+NastyPlayer scored 3.5 points, RandomPlayer scored 1.1 points, and TolerantPlayer scored 3.4 points.
+NastyPlayer scored 6.8 points, RandomPlayer scored 3.8 points, and FreakyPlayer scored 1.8 points.
+NastyPlayer scored 4.49 points, RandomPlayer scored 1.69 points, and T4TPlayer scored 3.14 points.
+NastyPlayer scored 3.74 points, RandomPlayer scored 0.99 points, and Panduga_Pranavi_Player scored 3.59 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 2.03 points, TolerantPlayer scored 1.98 points, and FreakyPlayer scored 2.03 points.
+NastyPlayer scored 2.09 points, TolerantPlayer scored 1.99 points, and T4TPlayer scored 2.04 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 3.0 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 2.09 points, T4TPlayer scored 2.04 points, and T4TPlayer scored 1.99 points.
+NastyPlayer scored 2.09 points, T4TPlayer scored 2.04 points, and Panduga_Pranavi_Player scored 1.99 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 4.06 points, RandomPlayer scored 3.71 points, and RandomPlayer scored 3.91 points.
+RandomPlayer scored 3.63 points, RandomPlayer scored 3.43 points, and TolerantPlayer scored 3.98 points.
+RandomPlayer scored 5.42 points, RandomPlayer scored 5.67 points, and FreakyPlayer scored 3.27 points.
+RandomPlayer scored 4.05 points, RandomPlayer scored 3.95 points, and T4TPlayer scored 3.6 points.
+RandomPlayer scored 2.81 points, RandomPlayer scored 2.81 points, and Panduga_Pranavi_Player scored 5.26 points.
+RandomPlayer scored 7.0 points, TolerantPlayer scored 4.5 points, and TolerantPlayer scored 4.5 points.
+RandomPlayer scored 1.29 points, TolerantPlayer scored 3.09 points, and FreakyPlayer scored 3.14 points.
+RandomPlayer scored 1.81 points, TolerantPlayer scored 4.06 points, and T4TPlayer scored 3.01 points.
+RandomPlayer scored 2.3 points, TolerantPlayer scored 3.35 points, and Panduga_Pranavi_Player scored 4.35 points.
+RandomPlayer scored 6.92 points, FreakyPlayer scored 4.62 points, and FreakyPlayer scored 4.62 points.
+RandomPlayer scored 1.68 points, FreakyPlayer scored 3.98 points, and T4TPlayer scored 2.98 points.
+RandomPlayer scored 1.03 points, FreakyPlayer scored 3.53 points, and Panduga_Pranavi_Player scored 3.48 points.
+RandomPlayer scored 3.7 points, T4TPlayer scored 3.8 points, and T4TPlayer scored 3.9 points.
+RandomPlayer scored 2.67 points, T4TPlayer scored 3.47 points, and Panduga_Pranavi_Player scored 4.62 points.
+RandomPlayer scored 6.96 points, Panduga_Pranavi_Player scored 4.46 points, and Panduga_Pranavi_Player scored 4.46 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+FreakyPlayer scored 1.65 points, FreakyPlayer scored 6.65 points, and T4TPlayer scored 3.9 points.
+FreakyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+FreakyPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 2.24 points, T4TPlayer scored 2.04 points, and Panduga_Pranavi_Player scored 2.04 points.
+FreakyPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.96 points, T4TPlayer scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 176.54004 points.
+T4TPlayer: 164.52003 points.
+FreakyPlayer: 161.54 points.
+TolerantPlayer: 155.02 points.
+NastyPlayer: 154.73999 points.
+NicePlayer: 143.13002 points.
+RandomPlayer: 139.34999 points.
+
+==================== Run 14 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.53 points, NicePlayer scored 4.53 points, and RandomPlayer scored 6.98 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.5 points, NastyPlayer scored 6.5 points, and RandomPlayer scored 4.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+NicePlayer scored 1.41 points, NastyPlayer scored 6.41 points, and T4TPlayer scored 4.06 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 3.18 points, RandomPlayer scored 5.38 points, and RandomPlayer scored 5.68 points.
+NicePlayer scored 4.35 points, RandomPlayer scored 7.1 points, and TolerantPlayer scored 4.35 points.
+NicePlayer scored 1.53 points, RandomPlayer scored 3.98 points, and FreakyPlayer scored 6.53 points.
+NicePlayer scored 3.45 points, RandomPlayer scored 6.25 points, and T4TPlayer scored 4.9 points.
+NicePlayer scored 1.77 points, RandomPlayer scored 4.47 points, and Panduga_Pranavi_Player scored 6.12 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.5 points, NastyPlayer scored 3.5 points, and RandomPlayer scored 1.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 5.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 5.24 points, RandomPlayer scored 2.59 points, and RandomPlayer scored 2.49 points.
+NastyPlayer scored 3.56 points, RandomPlayer scored 1.01 points, and TolerantPlayer scored 3.51 points.
+NastyPlayer scored 3.56 points, RandomPlayer scored 0.96 points, and FreakyPlayer scored 3.56 points.
+NastyPlayer scored 4.55 points, RandomPlayer scored 1.85 points, and T4TPlayer scored 3.0 points.
+NastyPlayer scored 3.62 points, RandomPlayer scored 1.27 points, and Panduga_Pranavi_Player scored 3.27 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 2.03 points, TolerantPlayer scored 1.98 points, and FreakyPlayer scored 2.03 points.
+NastyPlayer scored 2.09 points, TolerantPlayer scored 1.99 points, and T4TPlayer scored 2.04 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 5.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 6.41 points, FreakyPlayer scored 1.41 points, and T4TPlayer scored 4.06 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 2.09 points, T4TPlayer scored 1.99 points, and T4TPlayer scored 2.04 points.
+NastyPlayer scored 2.09 points, T4TPlayer scored 2.04 points, and Panduga_Pranavi_Player scored 1.99 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 3.54 points, RandomPlayer scored 4.09 points, and RandomPlayer scored 4.09 points.
+RandomPlayer scored 3.41 points, RandomPlayer scored 3.46 points, and TolerantPlayer scored 4.21 points.
+RandomPlayer scored 5.7 points, RandomPlayer scored 5.3 points, and FreakyPlayer scored 3.0 points.
+RandomPlayer scored 4.14 points, RandomPlayer scored 4.19 points, and T4TPlayer scored 3.99 points.
+RandomPlayer scored 3.13 points, RandomPlayer scored 2.48 points, and Panduga_Pranavi_Player scored 5.23 points.
+RandomPlayer scored 7.24 points, TolerantPlayer scored 4.14 points, and TolerantPlayer scored 4.14 points.
+RandomPlayer scored 6.94 points, TolerantPlayer scored 4.59 points, and FreakyPlayer scored 4.59 points.
+RandomPlayer scored 6.31 points, TolerantPlayer scored 3.66 points, and T4TPlayer scored 4.91 points.
+RandomPlayer scored 1.78 points, TolerantPlayer scored 3.53 points, and Panduga_Pranavi_Player scored 4.13 points.
+RandomPlayer scored 0.88 points, FreakyPlayer scored 3.68 points, and FreakyPlayer scored 3.68 points.
+RandomPlayer scored 6.19 points, FreakyPlayer scored 3.69 points, and T4TPlayer scored 5.04 points.
+RandomPlayer scored 1.06 points, FreakyPlayer scored 3.56 points, and Panduga_Pranavi_Player scored 3.46 points.
+RandomPlayer scored 4.29 points, T4TPlayer scored 3.99 points, and T4TPlayer scored 4.04 points.
+RandomPlayer scored 2.15 points, T4TPlayer scored 3.3 points, and Panduga_Pranavi_Player scored 4.15 points.
+RandomPlayer scored 6.88 points, Panduga_Pranavi_Player scored 4.58 points, and Panduga_Pranavi_Player scored 4.58 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 4.95 points, T4TPlayer scored 5.45 points, and Panduga_Pranavi_Player scored 6.2 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 0.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+FreakyPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+FreakyPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 5.04 points, T4TPlayer scored 5.39 points, and Panduga_Pranavi_Player scored 6.29 points.
+FreakyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.96 points, T4TPlayer scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+T4TPlayer: 176.09003 points.
+FreakyPlayer: 173.79999 points.
+Panduga_Pranavi_Player: 170.19003 points.
+TolerantPlayer: 154.69 points.
+NastyPlayer: 153.35999 points.
+NicePlayer: 149.84999 points.
+RandomPlayer: 142.26 points.
+
+==================== Run 15 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.59 points, NicePlayer scored 4.59 points, and RandomPlayer scored 6.94 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.62 points, NastyPlayer scored 6.62 points, and RandomPlayer scored 3.92 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+NicePlayer scored 1.5 points, NastyPlayer scored 6.5 points, and T4TPlayer scored 4.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 2.88 points, RandomPlayer scored 5.43 points, and RandomPlayer scored 5.53 points.
+NicePlayer scored 4.5 points, RandomPlayer scored 7.0 points, and TolerantPlayer scored 4.5 points.
+NicePlayer scored 4.62 points, RandomPlayer scored 6.92 points, and FreakyPlayer scored 4.62 points.
+NicePlayer scored 4.23 points, RandomPlayer scored 6.58 points, and T4TPlayer scored 4.83 points.
+NicePlayer scored 2.01 points, RandomPlayer scored 4.36 points, and Panduga_Pranavi_Player scored 6.31 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 1.41 points, FreakyPlayer scored 6.41 points, and T4TPlayer scored 4.06 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 4.89 points, T4TPlayer scored 5.44 points, and Panduga_Pranavi_Player scored 6.19 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.62 points, NastyPlayer scored 3.62 points, and RandomPlayer scored 0.92 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 5.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 5.06 points, RandomPlayer scored 2.51 points, and RandomPlayer scored 2.51 points.
+NastyPlayer scored 3.68 points, RandomPlayer scored 0.93 points, and TolerantPlayer scored 3.63 points.
+NastyPlayer scored 3.53 points, RandomPlayer scored 0.98 points, and FreakyPlayer scored 3.53 points.
+NastyPlayer scored 4.16 points, RandomPlayer scored 1.76 points, and T4TPlayer scored 2.96 points.
+NastyPlayer scored 3.38 points, RandomPlayer scored 1.23 points, and Panduga_Pranavi_Player scored 3.23 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 2.03 points, TolerantPlayer scored 1.98 points, and FreakyPlayer scored 2.03 points.
+NastyPlayer scored 2.12 points, TolerantPlayer scored 2.02 points, and T4TPlayer scored 2.02 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 2.0 points, FreakyPlayer scored 2.0 points, and FreakyPlayer scored 2.0 points.
+NastyPlayer scored 6.53 points, FreakyPlayer scored 1.53 points, and T4TPlayer scored 3.98 points.
+NastyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 2.06 points, T4TPlayer scored 2.01 points, and T4TPlayer scored 2.01 points.
+NastyPlayer scored 2.09 points, T4TPlayer scored 2.04 points, and Panduga_Pranavi_Player scored 1.99 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 4.29 points, RandomPlayer scored 4.09 points, and RandomPlayer scored 3.74 points.
+RandomPlayer scored 3.28 points, RandomPlayer scored 2.98 points, and TolerantPlayer scored 4.38 points.
+RandomPlayer scored 2.3 points, RandomPlayer scored 2.65 points, and FreakyPlayer scored 4.85 points.
+RandomPlayer scored 3.81 points, RandomPlayer scored 4.01 points, and T4TPlayer scored 3.86 points.
+RandomPlayer scored 2.76 points, RandomPlayer scored 2.71 points, and Panduga_Pranavi_Player scored 5.01 points.
+RandomPlayer scored 7.1 points, TolerantPlayer scored 4.35 points, and TolerantPlayer scored 4.35 points.
+RandomPlayer scored 1.06 points, TolerantPlayer scored 3.46 points, and FreakyPlayer scored 3.56 points.
+RandomPlayer scored 6.18 points, TolerantPlayer scored 3.78 points, and T4TPlayer scored 5.08 points.
+RandomPlayer scored 1.99 points, TolerantPlayer scored 3.29 points, and Panduga_Pranavi_Player scored 3.84 points.
+RandomPlayer scored 1.04 points, FreakyPlayer scored 3.44 points, and FreakyPlayer scored 3.44 points.
+RandomPlayer scored 6.18 points, FreakyPlayer scored 3.48 points, and T4TPlayer scored 4.98 points.
+RandomPlayer scored 1.01 points, FreakyPlayer scored 3.56 points, and Panduga_Pranavi_Player scored 3.51 points.
+RandomPlayer scored 4.15 points, T4TPlayer scored 4.2 points, and T4TPlayer scored 3.65 points.
+RandomPlayer scored 2.29 points, T4TPlayer scored 3.14 points, and Panduga_Pranavi_Player scored 4.49 points.
+RandomPlayer scored 6.68 points, Panduga_Pranavi_Player scored 4.88 points, and Panduga_Pranavi_Player scored 4.88 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+TolerantPlayer scored 2.0 points, FreakyPlayer scored 2.15 points, and T4TPlayer scored 2.05 points.
+TolerantPlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 4.95 points, T4TPlayer scored 5.45 points, and Panduga_Pranavi_Player scored 6.2 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 0.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+FreakyPlayer scored 6.68 points, FreakyPlayer scored 1.68 points, and T4TPlayer scored 3.88 points.
+FreakyPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+FreakyPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 2.09 points, T4TPlayer scored 2.04 points, and Panduga_Pranavi_Player scored 1.99 points.
+FreakyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.97 points, T4TPlayer scored 5.92 points, and Panduga_Pranavi_Player scored 5.87 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 172.49002 points.
+T4TPlayer: 163.51001 points.
+FreakyPlayer: 156.29 points.
+NastyPlayer: 156.17998 points.
+NicePlayer: 148.5 points.
+TolerantPlayer: 147.56999 points.
+RandomPlayer: 131.81999 points.
+
+==================== Run 16 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.5 points, NicePlayer scored 4.5 points, and RandomPlayer scored 7.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.44 points, NastyPlayer scored 6.44 points, and RandomPlayer scored 4.04 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.74 points, NastyPlayer scored 6.74 points, and T4TPlayer scored 3.84 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 2.85 points, RandomPlayer scored 5.55 points, and RandomPlayer scored 5.4 points.
+NicePlayer scored 4.59 points, RandomPlayer scored 6.94 points, and TolerantPlayer scored 4.59 points.
+NicePlayer scored 1.5 points, RandomPlayer scored 4.0 points, and FreakyPlayer scored 6.5 points.
+NicePlayer scored 3.84 points, RandomPlayer scored 6.24 points, and T4TPlayer scored 5.04 points.
+NicePlayer scored 2.01 points, RandomPlayer scored 4.26 points, and Panduga_Pranavi_Player scored 6.41 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+NicePlayer scored 1.38 points, FreakyPlayer scored 6.38 points, and T4TPlayer scored 4.08 points.
+NicePlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.59 points, NastyPlayer scored 3.59 points, and RandomPlayer scored 0.94 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 5.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 4.91 points, RandomPlayer scored 2.56 points, and RandomPlayer scored 2.41 points.
+NastyPlayer scored 3.71 points, RandomPlayer scored 1.01 points, and TolerantPlayer scored 3.56 points.
+NastyPlayer scored 3.56 points, RandomPlayer scored 0.96 points, and FreakyPlayer scored 3.56 points.
+NastyPlayer scored 4.4 points, RandomPlayer scored 1.8 points, and T4TPlayer scored 3.0 points.
+NastyPlayer scored 3.92 points, RandomPlayer scored 0.82 points, and Panduga_Pranavi_Player scored 3.82 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 2.03 points, TolerantPlayer scored 1.98 points, and FreakyPlayer scored 2.03 points.
+NastyPlayer scored 2.51 points, TolerantPlayer scored 2.06 points, and T4TPlayer scored 2.11 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 5.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 6.56 points, FreakyPlayer scored 1.56 points, and T4TPlayer scored 3.96 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 2.06 points, T4TPlayer scored 2.01 points, and T4TPlayer scored 2.01 points.
+NastyPlayer scored 2.18 points, T4TPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 2.03 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 4.0 points, RandomPlayer scored 4.4 points, and RandomPlayer scored 4.0 points.
+RandomPlayer scored 3.59 points, RandomPlayer scored 3.44 points, and TolerantPlayer scored 4.29 points.
+RandomPlayer scored 5.49 points, RandomPlayer scored 5.59 points, and FreakyPlayer scored 3.24 points.
+RandomPlayer scored 4.1 points, RandomPlayer scored 3.7 points, and T4TPlayer scored 4.0 points.
+RandomPlayer scored 2.71 points, RandomPlayer scored 2.86 points, and Panduga_Pranavi_Player scored 5.11 points.
+RandomPlayer scored 6.92 points, TolerantPlayer scored 4.62 points, and TolerantPlayer scored 4.62 points.
+RandomPlayer scored 1.21 points, TolerantPlayer scored 3.21 points, and FreakyPlayer scored 3.26 points.
+RandomPlayer scored 6.31 points, TolerantPlayer scored 3.36 points, and T4TPlayer scored 4.81 points.
+RandomPlayer scored 4.05 points, TolerantPlayer scored 3.3 points, and Panduga_Pranavi_Player scored 5.25 points.
+RandomPlayer scored 6.82 points, FreakyPlayer scored 4.77 points, and FreakyPlayer scored 4.77 points.
+RandomPlayer scored 1.91 points, FreakyPlayer scored 4.31 points, and T4TPlayer scored 2.86 points.
+RandomPlayer scored 4.52 points, FreakyPlayer scored 1.92 points, and Panduga_Pranavi_Player scored 6.12 points.
+RandomPlayer scored 3.96 points, T4TPlayer scored 3.96 points, and T4TPlayer scored 3.96 points.
+RandomPlayer scored 2.23 points, T4TPlayer scored 3.23 points, and Panduga_Pranavi_Player scored 3.78 points.
+RandomPlayer scored 7.0 points, Panduga_Pranavi_Player scored 4.4 points, and Panduga_Pranavi_Player scored 4.4 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 2.0 points, FreakyPlayer scored 2.15 points, and T4TPlayer scored 2.05 points.
+TolerantPlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 4.8 points, T4TPlayer scored 5.4 points, and Panduga_Pranavi_Player scored 6.2 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 3.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+FreakyPlayer scored 6.44 points, FreakyPlayer scored 1.44 points, and T4TPlayer scored 4.04 points.
+FreakyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+FreakyPlayer scored 2.15 points, T4TPlayer scored 2.0 points, and T4TPlayer scored 2.05 points.
+FreakyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and Panduga_Pranavi_Player scored 2.02 points.
+FreakyPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.89 points, T4TPlayer scored 5.89 points, and Panduga_Pranavi_Player scored 5.94 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 184.35004 points.
+NastyPlayer: 157.40997 points.
+T4TPlayer: 154.17 points.
+TolerantPlayer: 153.27002 points.
+RandomPlayer: 142.74 points.
+FreakyPlayer: 141.10999 points.
+NicePlayer: 140.18999 points.
+
+==================== Run 17 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.65 points, NicePlayer scored 4.65 points, and RandomPlayer scored 6.9 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.53 points, NastyPlayer scored 6.53 points, and RandomPlayer scored 3.98 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.56 points, NastyPlayer scored 6.56 points, and T4TPlayer scored 3.96 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 3.21 points, RandomPlayer scored 5.66 points, and RandomPlayer scored 5.41 points.
+NicePlayer scored 4.47 points, RandomPlayer scored 7.02 points, and TolerantPlayer scored 4.47 points.
+NicePlayer scored 4.74 points, RandomPlayer scored 6.84 points, and FreakyPlayer scored 4.74 points.
+NicePlayer scored 3.78 points, RandomPlayer scored 6.13 points, and T4TPlayer scored 5.13 points.
+NicePlayer scored 2.1 points, RandomPlayer scored 4.45 points, and Panduga_Pranavi_Player scored 6.25 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.41 points, NastyPlayer scored 3.41 points, and RandomPlayer scored 1.06 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 5.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 4.67 points, RandomPlayer scored 2.47 points, and RandomPlayer scored 2.42 points.
+NastyPlayer scored 3.71 points, RandomPlayer scored 1.36 points, and TolerantPlayer scored 3.21 points.
+NastyPlayer scored 3.53 points, RandomPlayer scored 0.98 points, and FreakyPlayer scored 3.53 points.
+NastyPlayer scored 4.49 points, RandomPlayer scored 1.79 points, and T4TPlayer scored 3.04 points.
+NastyPlayer scored 3.56 points, RandomPlayer scored 1.16 points, and Panduga_Pranavi_Player scored 3.36 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 3.0 points.
+NastyPlayer scored 2.09 points, TolerantPlayer scored 1.99 points, and T4TPlayer scored 2.04 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 3.0 points.
+NastyPlayer scored 6.41 points, FreakyPlayer scored 1.41 points, and T4TPlayer scored 4.06 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 2.15 points, T4TPlayer scored 2.0 points, and T4TPlayer scored 2.05 points.
+NastyPlayer scored 2.09 points, T4TPlayer scored 2.04 points, and Panduga_Pranavi_Player scored 1.99 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 3.83 points, RandomPlayer scored 4.28 points, and RandomPlayer scored 3.93 points.
+RandomPlayer scored 5.16 points, RandomPlayer scored 5.26 points, and TolerantPlayer scored 3.66 points.
+RandomPlayer scored 2.31 points, RandomPlayer scored 2.66 points, and FreakyPlayer scored 4.91 points.
+RandomPlayer scored 4.4 points, RandomPlayer scored 3.85 points, and T4TPlayer scored 4.15 points.
+RandomPlayer scored 2.97 points, RandomPlayer scored 2.77 points, and Panduga_Pranavi_Player scored 5.02 points.
+RandomPlayer scored 6.92 points, TolerantPlayer scored 4.62 points, and TolerantPlayer scored 4.62 points.
+RandomPlayer scored 1.12 points, TolerantPlayer scored 3.37 points, and FreakyPlayer scored 3.47 points.
+RandomPlayer scored 6.28 points, TolerantPlayer scored 3.93 points, and T4TPlayer scored 5.03 points.
+RandomPlayer scored 1.89 points, TolerantPlayer scored 3.34 points, and Panduga_Pranavi_Player scored 3.89 points.
+RandomPlayer scored 6.96 points, FreakyPlayer scored 4.56 points, and FreakyPlayer scored 4.56 points.
+RandomPlayer scored 6.52 points, FreakyPlayer scored 4.02 points, and T4TPlayer scored 4.82 points.
+RandomPlayer scored 1.03 points, FreakyPlayer scored 3.53 points, and Panduga_Pranavi_Player scored 3.48 points.
+RandomPlayer scored 4.01 points, T4TPlayer scored 3.76 points, and T4TPlayer scored 3.91 points.
+RandomPlayer scored 2.58 points, T4TPlayer scored 3.48 points, and Panduga_Pranavi_Player scored 4.18 points.
+RandomPlayer scored 7.0 points, Panduga_Pranavi_Player scored 4.4 points, and Panduga_Pranavi_Player scored 4.4 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+TolerantPlayer scored 1.99 points, FreakyPlayer scored 2.09 points, and T4TPlayer scored 2.04 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 4.71 points, T4TPlayer scored 5.61 points, and Panduga_Pranavi_Player scored 5.96 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 5.0 points, FreakyPlayer scored 0.0 points, and FreakyPlayer scored 5.0 points.
+FreakyPlayer scored 6.47 points, FreakyPlayer scored 1.47 points, and T4TPlayer scored 4.02 points.
+FreakyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+FreakyPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 2.15 points, T4TPlayer scored 2.05 points, and Panduga_Pranavi_Player scored 2.0 points.
+FreakyPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.98 points, T4TPlayer scored 5.93 points, and Panduga_Pranavi_Player scored 5.93 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 174.89005 points.
+T4TPlayer: 167.03001 points.
+NastyPlayer: 164.81998 points.
+NicePlayer: 160.53 points.
+TolerantPlayer: 150.55002 points.
+FreakyPlayer: 147.17998 points.
+RandomPlayer: 143.36 points.
+
+==================== Run 18 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.02 points, NicePlayer scored 4.02 points, and RandomPlayer scored 7.32 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.23 points, NastyPlayer scored 6.23 points, and RandomPlayer scored 4.18 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.38 points, NastyPlayer scored 6.38 points, and T4TPlayer scored 4.08 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 3.03 points, RandomPlayer scored 5.63 points, and RandomPlayer scored 5.38 points.
+NicePlayer scored 4.71 points, RandomPlayer scored 6.86 points, and TolerantPlayer scored 4.71 points.
+NicePlayer scored 1.32 points, RandomPlayer scored 4.12 points, and FreakyPlayer scored 6.32 points.
+NicePlayer scored 4.14 points, RandomPlayer scored 6.34 points, and T4TPlayer scored 5.04 points.
+NicePlayer scored 1.68 points, RandomPlayer scored 4.73 points, and Panduga_Pranavi_Player scored 5.83 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.56 points, NastyPlayer scored 3.56 points, and RandomPlayer scored 0.96 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 5.0 points, NastyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 4.79 points, RandomPlayer scored 2.19 points, and RandomPlayer scored 2.74 points.
+NastyPlayer scored 3.59 points, RandomPlayer scored 1.09 points, and TolerantPlayer scored 3.44 points.
+NastyPlayer scored 3.44 points, RandomPlayer scored 1.04 points, and FreakyPlayer scored 3.44 points.
+NastyPlayer scored 4.31 points, RandomPlayer scored 1.71 points, and T4TPlayer scored 3.06 points.
+NastyPlayer scored 3.35 points, RandomPlayer scored 1.2 points, and Panduga_Pranavi_Player scored 3.25 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 3.0 points.
+NastyPlayer scored 2.12 points, TolerantPlayer scored 2.02 points, and T4TPlayer scored 2.02 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 3.0 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 8.0 points, FreakyPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 2.09 points, T4TPlayer scored 1.99 points, and T4TPlayer scored 2.04 points.
+NastyPlayer scored 2.18 points, T4TPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 2.03 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 3.9 points, RandomPlayer scored 3.65 points, and RandomPlayer scored 4.45 points.
+RandomPlayer scored 5.24 points, RandomPlayer scored 5.64 points, and TolerantPlayer scored 3.44 points.
+RandomPlayer scored 5.34 points, RandomPlayer scored 5.54 points, and FreakyPlayer scored 2.64 points.
+RandomPlayer scored 3.9 points, RandomPlayer scored 4.0 points, and T4TPlayer scored 3.9 points.
+RandomPlayer scored 3.0 points, RandomPlayer scored 2.75 points, and Panduga_Pranavi_Player scored 5.05 points.
+RandomPlayer scored 7.14 points, TolerantPlayer scored 4.29 points, and TolerantPlayer scored 4.29 points.
+RandomPlayer scored 1.21 points, TolerantPlayer scored 3.21 points, and FreakyPlayer scored 3.26 points.
+RandomPlayer scored 6.32 points, TolerantPlayer scored 3.72 points, and T4TPlayer scored 4.92 points.
+RandomPlayer scored 1.7 points, TolerantPlayer scored 3.4 points, and Panduga_Pranavi_Player scored 3.7 points.
+RandomPlayer scored 1.16 points, FreakyPlayer scored 3.26 points, and FreakyPlayer scored 3.26 points.
+RandomPlayer scored 1.64 points, FreakyPlayer scored 4.49 points, and T4TPlayer scored 3.19 points.
+RandomPlayer scored 4.3 points, FreakyPlayer scored 1.95 points, and Panduga_Pranavi_Player scored 6.35 points.
+RandomPlayer scored 4.79 points, T4TPlayer scored 4.19 points, and T4TPlayer scored 4.34 points.
+RandomPlayer scored 2.05 points, T4TPlayer scored 3.2 points, and Panduga_Pranavi_Player scored 4.15 points.
+RandomPlayer scored 6.74 points, Panduga_Pranavi_Player scored 4.79 points, and Panduga_Pranavi_Player scored 4.79 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 2.0 points, FreakyPlayer scored 2.0 points, and FreakyPlayer scored 2.0 points.
+FreakyPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+FreakyPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+FreakyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and Panduga_Pranavi_Player scored 2.02 points.
+FreakyPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 183.83003 points.
+T4TPlayer: 169.85002 points.
+NastyPlayer: 165.80997 points.
+TolerantPlayer: 158.34001 points.
+NicePlayer: 146.37 points.
+FreakyPlayer: 145.25 points.
+RandomPlayer: 139.95001 points.
+
+==================== Run 19 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.5 points, NicePlayer scored 4.5 points, and RandomPlayer scored 7.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.62 points, NastyPlayer scored 6.62 points, and RandomPlayer scored 3.92 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.5 points, NastyPlayer scored 6.5 points, and T4TPlayer scored 4.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 2.94 points, RandomPlayer scored 5.64 points, and RandomPlayer scored 5.34 points.
+NicePlayer scored 4.53 points, RandomPlayer scored 6.98 points, and TolerantPlayer scored 4.53 points.
+NicePlayer scored 4.41 points, RandomPlayer scored 7.06 points, and FreakyPlayer scored 4.41 points.
+NicePlayer scored 3.9 points, RandomPlayer scored 6.25 points, and T4TPlayer scored 5.05 points.
+NicePlayer scored 1.95 points, RandomPlayer scored 4.4 points, and Panduga_Pranavi_Player scored 6.25 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.47 points, FreakyPlayer scored 6.47 points, and T4TPlayer scored 4.02 points.
+NicePlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.65 points, NastyPlayer scored 3.65 points, and RandomPlayer scored 0.9 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and FreakyPlayer scored 2.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 4.85 points, RandomPlayer scored 2.7 points, and RandomPlayer scored 2.25 points.
+NastyPlayer scored 3.68 points, RandomPlayer scored 0.93 points, and TolerantPlayer scored 3.63 points.
+NastyPlayer scored 6.5 points, RandomPlayer scored 4.0 points, and FreakyPlayer scored 1.5 points.
+NastyPlayer scored 4.73 points, RandomPlayer scored 1.63 points, and T4TPlayer scored 3.28 points.
+NastyPlayer scored 3.62 points, RandomPlayer scored 0.97 points, and Panduga_Pranavi_Player scored 3.57 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 2.03 points, TolerantPlayer scored 1.98 points, and FreakyPlayer scored 2.03 points.
+NastyPlayer scored 2.12 points, TolerantPlayer scored 2.02 points, and T4TPlayer scored 2.02 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 5.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and T4TPlayer scored 2.02 points.
+NastyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and Panduga_Pranavi_Player scored 2.02 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 4.49 points, RandomPlayer scored 3.69 points, and RandomPlayer scored 3.74 points.
+RandomPlayer scored 2.85 points, RandomPlayer scored 2.6 points, and TolerantPlayer scored 4.55 points.
+RandomPlayer scored 5.48 points, RandomPlayer scored 5.53 points, and FreakyPlayer scored 3.03 points.
+RandomPlayer scored 4.29 points, RandomPlayer scored 4.19 points, and T4TPlayer scored 3.84 points.
+RandomPlayer scored 2.95 points, RandomPlayer scored 2.7 points, and Panduga_Pranavi_Player scored 4.55 points.
+RandomPlayer scored 6.92 points, TolerantPlayer scored 4.62 points, and TolerantPlayer scored 4.62 points.
+RandomPlayer scored 7.02 points, TolerantPlayer scored 4.47 points, and FreakyPlayer scored 4.47 points.
+RandomPlayer scored 6.26 points, TolerantPlayer scored 3.96 points, and T4TPlayer scored 5.06 points.
+RandomPlayer scored 2.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 4.04 points.
+RandomPlayer scored 4.02 points, FreakyPlayer scored 6.47 points, and FreakyPlayer scored 1.47 points.
+RandomPlayer scored 6.29 points, FreakyPlayer scored 3.84 points, and T4TPlayer scored 4.99 points.
+RandomPlayer scored 0.89 points, FreakyPlayer scored 3.74 points, and Panduga_Pranavi_Player scored 3.69 points.
+RandomPlayer scored 4.96 points, T4TPlayer scored 4.61 points, and T4TPlayer scored 4.31 points.
+RandomPlayer scored 2.06 points, T4TPlayer scored 2.96 points, and Panduga_Pranavi_Player scored 4.06 points.
+RandomPlayer scored 6.98 points, Panduga_Pranavi_Player scored 4.43 points, and Panduga_Pranavi_Player scored 4.43 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 1.98 points, FreakyPlayer scored 2.03 points, and FreakyPlayer scored 2.03 points.
+TolerantPlayer scored 6.0 points, FreakyPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 5.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 0.0 points.
+FreakyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+FreakyPlayer scored 3.24 points, FreakyPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+FreakyPlayer scored 2.18 points, T4TPlayer scored 2.03 points, and T4TPlayer scored 2.03 points.
+FreakyPlayer scored 4.8 points, T4TPlayer scored 5.5 points, and Panduga_Pranavi_Player scored 6.1 points.
+FreakyPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.98 points, T4TPlayer scored 5.93 points, and Panduga_Pranavi_Player scored 5.93 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 184.95004 points.
+T4TPlayer: 161.54999 points.
+TolerantPlayer: 153.18001 points.
+RandomPlayer: 150.12 points.
+NastyPlayer: 149.43 points.
+NicePlayer: 149.16 points.
+FreakyPlayer: 139.24998 points.
+
+==================== Run 20 ====================
+
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and NicePlayer scored 6.0 points.
+NicePlayer scored 3.0 points, NicePlayer scored 3.0 points, and NastyPlayer scored 8.0 points.
+NicePlayer scored 4.17 points, NicePlayer scored 4.17 points, and RandomPlayer scored 7.22 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and FreakyPlayer scored 6.0 points.
+NicePlayer scored 6.0 points, NicePlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, NicePlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, NastyPlayer scored 5.0 points, and NastyPlayer scored 5.0 points.
+NicePlayer scored 1.56 points, NastyPlayer scored 6.56 points, and RandomPlayer scored 3.96 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and TolerantPlayer scored 3.0 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and FreakyPlayer scored 3.0 points.
+NicePlayer scored 1.62 points, NastyPlayer scored 6.62 points, and T4TPlayer scored 3.92 points.
+NicePlayer scored 3.0 points, NastyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 3.15 points, RandomPlayer scored 5.65 points, and RandomPlayer scored 5.4 points.
+NicePlayer scored 4.47 points, RandomPlayer scored 7.02 points, and TolerantPlayer scored 4.47 points.
+NicePlayer scored 1.41 points, RandomPlayer scored 4.06 points, and FreakyPlayer scored 6.41 points.
+NicePlayer scored 3.69 points, RandomPlayer scored 6.24 points, and T4TPlayer scored 4.99 points.
+NicePlayer scored 2.1 points, RandomPlayer scored 4.25 points, and Panduga_Pranavi_Player scored 6.45 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+NicePlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+NicePlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+NicePlayer scored 0.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+NicePlayer scored 1.32 points, FreakyPlayer scored 6.32 points, and T4TPlayer scored 4.12 points.
+NicePlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NicePlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+NicePlayer scored 4.92 points, T4TPlayer scored 5.47 points, and Panduga_Pranavi_Player scored 6.17 points.
+NicePlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and NastyPlayer scored 2.0 points.
+NastyPlayer scored 3.62 points, NastyPlayer scored 3.62 points, and RandomPlayer scored 0.92 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and TolerantPlayer scored 1.98 points.
+NastyPlayer scored 2.0 points, NastyPlayer scored 2.0 points, and FreakyPlayer scored 2.0 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+NastyPlayer scored 2.03 points, NastyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 5.06 points, RandomPlayer scored 2.61 points, and RandomPlayer scored 2.41 points.
+NastyPlayer scored 3.53 points, RandomPlayer scored 1.13 points, and TolerantPlayer scored 3.38 points.
+NastyPlayer scored 3.59 points, RandomPlayer scored 0.94 points, and FreakyPlayer scored 3.59 points.
+NastyPlayer scored 4.61 points, RandomPlayer scored 2.01 points, and T4TPlayer scored 2.86 points.
+NastyPlayer scored 3.62 points, RandomPlayer scored 1.02 points, and Panduga_Pranavi_Player scored 3.52 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and TolerantPlayer scored 3.0 points.
+NastyPlayer scored 2.03 points, TolerantPlayer scored 1.98 points, and FreakyPlayer scored 2.03 points.
+NastyPlayer scored 2.12 points, TolerantPlayer scored 2.02 points, and T4TPlayer scored 2.02 points.
+NastyPlayer scored 8.0 points, TolerantPlayer scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+NastyPlayer scored 2.0 points, FreakyPlayer scored 2.0 points, and FreakyPlayer scored 2.0 points.
+NastyPlayer scored 6.35 points, FreakyPlayer scored 1.35 points, and T4TPlayer scored 4.1 points.
+NastyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+NastyPlayer scored 2.06 points, T4TPlayer scored 2.01 points, and T4TPlayer scored 2.01 points.
+NastyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and Panduga_Pranavi_Player scored 2.02 points.
+NastyPlayer scored 8.0 points, Panduga_Pranavi_Player scored 3.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+RandomPlayer scored 4.16 points, RandomPlayer scored 4.31 points, and RandomPlayer scored 4.01 points.
+RandomPlayer scored 3.96 points, RandomPlayer scored 3.66 points, and TolerantPlayer scored 4.26 points.
+RandomPlayer scored 2.42 points, RandomPlayer scored 2.52 points, and FreakyPlayer scored 4.82 points.
+RandomPlayer scored 4.12 points, RandomPlayer scored 4.57 points, and T4TPlayer scored 4.07 points.
+RandomPlayer scored 2.69 points, RandomPlayer scored 2.34 points, and Panduga_Pranavi_Player scored 4.89 points.
+RandomPlayer scored 7.14 points, TolerantPlayer scored 4.29 points, and TolerantPlayer scored 4.29 points.
+RandomPlayer scored 0.89 points, TolerantPlayer scored 3.69 points, and FreakyPlayer scored 3.74 points.
+RandomPlayer scored 6.35 points, TolerantPlayer scored 3.6 points, and T4TPlayer scored 4.85 points.
+RandomPlayer scored 2.16 points, TolerantPlayer scored 3.36 points, and Panduga_Pranavi_Player scored 4.16 points.
+RandomPlayer scored 6.98 points, FreakyPlayer scored 4.53 points, and FreakyPlayer scored 4.53 points.
+RandomPlayer scored 1.83 points, FreakyPlayer scored 4.43 points, and T4TPlayer scored 2.98 points.
+RandomPlayer scored 4.25 points, FreakyPlayer scored 1.95 points, and Panduga_Pranavi_Player scored 6.4 points.
+RandomPlayer scored 3.96 points, T4TPlayer scored 3.81 points, and T4TPlayer scored 3.71 points.
+RandomPlayer scored 2.42 points, T4TPlayer scored 3.17 points, and Panduga_Pranavi_Player scored 4.17 points.
+RandomPlayer scored 6.72 points, Panduga_Pranavi_Player scored 4.82 points, and Panduga_Pranavi_Player scored 4.82 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and TolerantPlayer scored 6.0 points.
+TolerantPlayer scored 3.0 points, TolerantPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 6.0 points, TolerantPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 3.24 points, TolerantPlayer scored 3.24 points, and Panduga_Pranavi_Player scored 7.84 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 3.0 points, and FreakyPlayer scored 8.0 points.
+TolerantPlayer scored 1.99 points, FreakyPlayer scored 2.09 points, and T4TPlayer scored 2.04 points.
+TolerantPlayer scored 3.0 points, FreakyPlayer scored 8.0 points, and Panduga_Pranavi_Player scored 3.0 points.
+TolerantPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+TolerantPlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+TolerantPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 0.0 points, FreakyPlayer scored 5.0 points, and FreakyPlayer scored 5.0 points.
+FreakyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and T4TPlayer scored 1.98 points.
+FreakyPlayer scored 2.03 points, FreakyPlayer scored 2.03 points, and Panduga_Pranavi_Player scored 1.98 points.
+FreakyPlayer scored 2.12 points, T4TPlayer scored 2.02 points, and T4TPlayer scored 2.02 points.
+FreakyPlayer scored 5.94 points, T4TPlayer scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+FreakyPlayer scored 5.94 points, Panduga_Pranavi_Player scored 5.99 points, and Panduga_Pranavi_Player scored 5.99 points.
+T4TPlayer scored 6.0 points, T4TPlayer scored 6.0 points, and T4TPlayer scored 6.0 points.
+T4TPlayer scored 5.89 points, T4TPlayer scored 5.89 points, and Panduga_Pranavi_Player scored 5.94 points.
+T4TPlayer scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+Panduga_Pranavi_Player scored 5.96 points, Panduga_Pranavi_Player scored 5.96 points, and Panduga_Pranavi_Player scored 5.96 points.
+
+Tournament Results
+Panduga_Pranavi_Player: 178.54005 points.
+T4TPlayer: 155.87 points.
+FreakyPlayer: 147.93999 points.
+TolerantPlayer: 147.91 points.
+NastyPlayer: 147.71999 points.
+NicePlayer: 141.24 points.
+RandomPlayer: 136.3 points.
+
+==================== Average Summary ====================
+
+Panduga_Pranavi_Player: 177.4220 points over 20 runs
+T4TPlayer: 162.8555 points over 20 runs
+NastyPlayer: 157.5045 points over 20 runs
+TolerantPlayer: 155.4450 points over 20 runs
+FreakyPlayer: 153.4125 points over 20 runs
+NicePlayer: 147.4200 points over 20 runs
+RandomPlayer: 140.7645 points over 20 runs

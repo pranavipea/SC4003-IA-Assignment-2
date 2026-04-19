@@ -1,0 +1,217 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{xcolor}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+\lstset{
+    basicstyle=\ttfamily\small,
+    breaklines=true,
+    frame=single,
+    columns=fullflexible
+}
+
+\title{\textbf{SC4003 Intelligent Agents Assignment 2}}
+\author{
+    \textbf{Name}: Pranavi Panduga\\
+    \textbf{Matriculation ID}: U2222479D\\
+}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+
+\section{Introduction}
+
+The objective of this assignment is to design a player for a three-player version of the iterated Prisoner's Dilemma. In each round, every player chooses either to cooperate or defect. The goal is to achieve a high total tournament score against a range of baseline strategies.
+
+\section{Dilemma Description}
+
+The actions used by the simulator are:
+
+\begin{center}
+\begin{tabular}{cl}
+\toprule
+Value & Action \\
+\midrule
+\texttt{0} & Cooperate \\
+\texttt{1} & Defect \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Mutual cooperation gives a stable reward to all players, while defection can produce a higher short-term payoff. However, repeated defection can reduce long-term performance, especially against strategies that retaliate.
+
+\section{Baseline Strategies}
+
+\begin{center}
+\begin{tabular}{p{0.28\linewidth}p{0.62\linewidth}}
+\toprule
+Player Type & Behaviour \\
+\midrule
+NicePlayer & Always cooperates. \\
+NastyPlayer & Always defects. \\
+RandomPlayer & Randomly cooperates or defects. \\
+TolerantPlayer & Defects only when other opponents defect more than cooperate. \\
+FreakyPlayer & Randomly chooses at the start to always cooperate or always defect. \\
+T4TPlayer & Uses tit-for-tat against a randomly selected opponent. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Proposed Strategy}
+\subsection{Decision Rules}
+
+The proposed strategy is adaptive. The strategy applies the following decision order:
+\begin{enumerate}
+    \item Cooperate on the first round.
+    \item If both opponents are persistent defectors, defect.
+    \item If one opponent is a persistent defector, check whether the other is safe to cooperate with.
+    \item In all-cooperation matches, use two spaced probe defections.
+    \item If an opponent appears reciprocal, cooperate.
+    \item If both opponents are passive cooperators, defect directly.
+    \item If an opponent appears random or recently hostile, defect.
+    \item Otherwise, cooperate.
+\end{enumerate}
+
+\subsection{Opponent Classification}
+
+\begin{center}
+\begin{tabular}{p{0.25\linewidth}p{0.38\linewidth}p{0.27\linewidth}}
+\toprule
+Opponent Type & Meaning & Response \\
+\midrule
+Relentless defector & Defects very frequently or has recently defected in most rounds. & Defect back. \\
+\midrule
+Passive cooperator & Never defects, even after our defections. & Defect directly if both opponents are passive. \\
+\midrule
+Reactive cooperator & Retaliates after our defections but usually cooperates. & Cooperate or exploit carefully. \\
+\midrule
+Random-like player & Defects at an unstable rate and switches actions frequently. & Defect. \\
+\midrule
+Self-like player & Appears to mirror our behaviour. & Cooperate. \\
+\midrule
+Recently hostile player & Has defected often in the recent window. & Defect temporarily. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Testing}
+\subsection{Testing Setup}
+The tournament was run using the command:
+
+\begin{lstlisting}[language=bash]
+./run.sh 100 20
+\end{lstlisting}
+
+The script compiles the Java files into \texttt{build/classes}, runs 20 tournaments with 100 rounds per match, and saves the output into \texttt{tournament\_results.txt}.
+
+\subsection{Results}
+
+The tournament was run for 20 independent runs, each match consisting of 100 rounds. Since several baseline strategies incorporate randomness (\texttt{RandomPlayer}, \texttt{FreakyPlayer}, \texttt{T4TPlayer}), averaging over 20 runs produces a more reliable comparison than any single tournament.
+Table~\ref{tab:perrun} shows the per-run rankings and Table~\ref{tab:avg} shows
+the final average scores.
+
+The updated averages are shown in Table~\ref{tab:avg}. The proposed player finished first overall with 177.4220 points, ahead of \texttt{T4TPlayer} at 162.8555 and \texttt{NastyPlayer} at 157.5045. It led the next best player by 14.5665 points.
+
+\begin{table}[h!]
+\centering
+\caption{Per-run tournament scores (100 rounds per match)}
+\label{tab:perrun}
+\small
+\begin{tabular}{crrrrrrr}
+\toprule
+Run & \texttt{Pranavi's Player} & \texttt{T4T} & \texttt{Nasty} & \texttt{Tolerant} & \texttt{Freaky} & \texttt{Nice} & \texttt{Random} \\
+\midrule
+1  & \textbf{166.67} & 162.52 & 150.93 & 160.13 & 159.71 & 149.79 & 139.89 \\
+2  & \textbf{174.45} & 162.85 & 149.61 & 162.03 & 152.71 & 138.99 & 151.16 \\
+3  & \textbf{175.63} & 160.53 & 165.09 & 152.64 & 166.19 & 147.63 & 132.53 \\
+4  & \textbf{179.48} & 164.94 & 150.81 & 158.64 & 151.27 & 141.09 & 151.45 \\
+5  & \textbf{176.28} & 163.38 & 164.07 & 159.81 & 149.16 & 152.76 & 142.30 \\
+6  & \textbf{175.68} & 155.29 & 161.04 & 150.88 & 153.10 & 146.97 & 132.00 \\
+7  & \textbf{178.33} & 164.89 & 151.53 & 159.14 & 148.56 & 151.92 & 138.67 \\
+8  & \textbf{180.96} & 154.98 & 157.38 & 158.20 & 146.30 & 146.52 & 131.70 \\
+9  & \textbf{171.29} & 157.02 & 152.25 & 158.05 & 157.94 & 146.94 & 142.91 \\
+10 & \textbf{185.45} & 157.50 & 160.02 & 159.31 & 154.60 & 153.69 & 152.03 \\
+11 & \textbf{183.53} & 171.90 & 172.32 & 156.04 & 158.88 & 146.40 & 142.01 \\
+12 & \textbf{174.91} & 168.72 & 165.57 & 153.50 & 157.47 & 146.73 & 132.74 \\
+13 & \textbf{176.54} & 164.52 & 154.74 & 155.02 & 161.54 & 143.13 & 139.35 \\
+14 & 170.19 & \textbf{176.09} & 153.36 & 154.69 & 173.80 & 149.85 & 142.26 \\
+15 & \textbf{172.49} & 163.51 & 156.18 & 147.57 & 156.29 & 148.50 & 131.82 \\
+16 & \textbf{184.35} & 154.17 & 157.41 & 153.27 & 141.11 & 140.19 & 142.74 \\
+17 & \textbf{174.89} & 167.03 & 164.82 & 150.55 & 147.18 & 160.53 & 143.36 \\
+18 & \textbf{183.83} & 169.85 & 165.81 & 158.34 & 145.25 & 146.37 & 139.95 \\
+19 & \textbf{184.95} & 161.55 & 149.43 & 153.18 & 139.25 & 149.16 & 150.12 \\
+20 & \textbf{178.54} & 155.87 & 147.72 & 147.91 & 147.94 & 141.24 & 136.30 \\
+\midrule
+\textbf{Avg} & \textbf{177.42} & 162.86 & 157.50 & 155.45 & 153.41 & 147.42 & 140.76 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h!]
+\centering
+\caption{Final average scores over 20 runs (100 rounds per match)}
+\label{tab:avg}
+\begin{tabular}{clcc}
+\toprule
+Rank & Player & Avg.\ Score & Range (min--max) \\
+\midrule
+1 & \textbf{\texttt{Panduga\_Pranavi\_Player}} & \textbf{177.42} & 166.67--185.45 \\
+2 & \texttt{T4TPlayer}               & 162.86 & 154.17--176.09 \\
+3 & \texttt{NastyPlayer}             & 157.50 & 147.72--172.32 \\
+4 & \texttt{TolerantPlayer}          & 155.45 & 147.57--162.03 \\
+5 & \texttt{FreakyPlayer}            & 153.41 & 139.25--173.80 \\
+6 & \texttt{NicePlayer}              & 147.42 & 138.99--160.53 \\
+7 & \texttt{RandomPlayer}            & 140.76 & 131.70--152.03 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Analysis}
+
+The proposed strategy ranked first in 19 of the 20 runs and achieved the highest average score of 177.42. It outperformed the next best strategy (\texttt{T4TPlayer} at 162.86) by approximately 14.57 points and the baseline average of 152.90 by roughly 24.52 points.
+
+In run 14, T4TPlayer came first (176.09) and FreakyPlayer came second (173.80), with Pranavi third (170.19). This is consistent with the short T4T benefits from less history being needed, and FreakyPlayer got lucky (as it committed to always cooperate at the start of that match, which happened to be the right decision).
+
+\texttt{NastyPlayer} placed third overall (157.50), ahead of
+\texttt{TolerantPlayer} (155.45). A committed defector picks up payoffs of 5 or 8 whenever at least one opponent cooperates, and some opponent combinations provide that opportunity throughout the match. \texttt{TolerantPlayer} and \texttt{NicePlayer} score lower as they cooperate even in unfavourable conditions, receiving low payoffs against defectors.
+
+\texttt{FreakyPlayer} showed the widest score range (139.25 to 173.80) across runs, consistent with its design: it commits to a fixed action at the start of each match, so its result depends heavily on which action was chosen and who its
+opponents were in that run.
+
+The random baseline scored lowest on average (140.76), confirming that unpredictable behaviour is penalised in repeated play because it cannot build or maintain cooperative equilibria.
+
+\section{Limitations}
+
+\begin{itemize}
+    \item Early classifications may be inaccurate because limited history is available.
+    \item Random players may temporarily appear cooperative or hostile by chance.
+    \item The strategy does not know the exact final round, so it does not use end-game defection.
+    \item Fixed thresholds may not be optimal for every opponent combination.
+\end{itemize}
+
+\section{Possible Improvements}
+
+\begin{itemize}
+    \item Run many tournaments and evaluate average score instead of one run.
+    \item Tune classification thresholds using repeated experiments.
+    \item Add forgiveness so the player can return to cooperation after temporary hostility.
+    \item Adjust the cautious defection rate based on the two opponents' behaviour.
+\end{itemize}
+
+\end{document}
